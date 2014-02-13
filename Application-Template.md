@@ -1,4 +1,4 @@
-Please use the following application template when applying to Google Summer of Code. [Contact us](https://groups.google.com/forum/?fromgroups#!forum/plasma-umass-gsoc) on our mailing list if you have any questions, or if you want advice on your proposal.
+Please use the following application template when applying to our Google Summer of Code organization. [Contact us](https://groups.google.com/forum/?fromgroups#!forum/plasma-umass-gsoc) on our mailing list if you have any questions, or if you want advice on your proposal.
 
 **Part 1. Your general information**
 
