@@ -1,5 +1,3 @@
-# Google Summer of Code 2014
-
 We are looking forward to working with students on the following
 exciting projects:
 * [AutoMan](http://www.automan-lang.org): a language for programming with people
