@@ -1,1 +1,18 @@
-Ideas to go here (very soon).
+GSoC-2014
+=========
+
+# Google Summer of Code 2014
+
+We are looking forward to working with students on the following
+exciting projects:
+* [AutoMan](http://www.automan-lang.org): a language for programming with people
+* [CheckCell](http://www.checkcell.org): a "data debugging" plug-in that finds data bugs in spreadsheets
+* [Doppio](http://doppiojvm.org): a *complete* JVM in TypeScript
+* [Synoptic](http://synoptic.googlecode.com): a tool to extract visually informative models from raw logs
+
+Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
+
+Please use the following [**template**](https://groups.google.com/forum/?fromgroups=#!topic/plasma-umass-gsoc/XavPL34PUys) for your project proposal.
+
+[googlegroup]: https://groups.google.com/forum/?fromgroups#!forum/plasma-umass-gsoc
+[googadvice]: https://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents
