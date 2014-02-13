@@ -1,1 +1,1 @@
-Welcome to the GSoC-2014 wiki!
+Please see our [[Ideas List]] for Google Summer of Code 2014 projects.
