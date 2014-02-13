@@ -5,7 +5,7 @@ exciting projects:
 * [Doppio](http://doppiojvm.org)[&#x25BC;](#doppio): a *complete* JVM in TypeScript
 * [BrowserFS](https://github.com/jvilk/browserfs)[&#x25BC;](#browserfs): a full-featured file system in the browser
 * [Synoptic](http://synoptic.googlecode.com): a tool to extract visually informative models from raw logs
-* [SurveyMan](https://github.com/etosch/SurveyMan): a tool for designing and deploying surveys on crowdsourcing platforms
+* [SurveyMan](https://github.com/etosch/SurveyMan): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
 
 Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
 
