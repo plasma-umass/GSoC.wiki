@@ -8,7 +8,7 @@ exciting projects:
 
 Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
 
-Please use the following [**template**](https://groups.google.com/forum/?fromgroups=#!topic/plasma-umass-gsoc/XavPL34PUys) for your project proposal.
+Please use our [[Application Template]] for your project proposal.
 
 [googlegroup]: https://groups.google.com/forum/?fromgroups#!forum/plasma-umass-gsoc
 [googadvice]: https://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents
