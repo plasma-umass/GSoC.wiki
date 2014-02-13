@@ -2,8 +2,8 @@ We are looking forward to working with students on the following
 exciting projects:
 * [AutoMan](http://www.automan-lang.org): a language for programming with people
 * [CheckCell](http://www.checkcell.org): a "data debugging" plug-in that finds data bugs in spreadsheets
-* [Doppio](http://doppiojvm.org)[&#x25BC;](#Doppio): a *complete* JVM in TypeScript
-* [BrowserFS](https://github.com/jvilk/browserfs)[&#x25BC;](#BrowserFS): a full-featured file system in the browser
+* [Doppio](http://doppiojvm.org)[&#x25BC;](#doppio): a *complete* JVM in TypeScript
+* [BrowserFS](https://github.com/jvilk/browserfs)[&#x25BC;](#browserfs): a full-featured file system in the browser
 * [Synoptic](http://synoptic.googlecode.com): a tool to extract visually informative models from raw logs
 * [SurveyMan](https://github.com/etosch/SurveyMan): a tool for designing and deploying surveys on crowdsourcing platforms
 
