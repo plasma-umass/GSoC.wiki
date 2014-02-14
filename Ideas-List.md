@@ -1,9 +1,24 @@
 We are looking forward to working with students on the following
 exciting projects:
 * [AutoMan](http://www.automan-lang.org)[&#x25BC;](#automan): a language for programming with people
+  * [Support for a Java API &#x25BC;](#support-for-a-java-api)
+  * [Support for a Web API &#x25BC;](#support-for-a-web-api)
+  * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
+  * [Support for a Simulator / Trace Replayer &#x25BC;](#support-for-a-simulator-trace-replayer)
 * [Doppio](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio): a *complete* JVM in TypeScript
+  * [Improve Doppio's native method interface &#x25BC;](#improve-doppios-native-method-interface)
+  * [Interoperability with GWT's JSNI &#x25BC;](#interoperability-with-gwts-jsni)
+  * [Java 7/8 Support &#x25BC;](#java-78-support)
+  * [Move socket support into separate library. &#x25BC;](#move-socket-support-into-separate-library)
+  * [Build a Stepping Debugger &#x25BC;](#build-a-stepping-debugger)
 * [BrowserFS](https://github.com/jvilk/browserfs)[&#x25BC;](#browserfs): a full-featured file system in the browser
+  * [GWT frontend &#x25BC;](#gwt-frontend)
+  * [Cloud storage backend for Google Drive &#x25BC;](#cloud-storage-backend-for-google-drive)
+  * [Speed regression test suite &#x25BC;](#speed-regression-test-suite)
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
+  * [R Interface &#x25BC;](#r-interface)
+  * [Web Interface &#x25BC;](#web-interface)
+  * [Spreadsheet Plugin &#x25BC;](#spreadsheet-plugin)
 
 Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
 
