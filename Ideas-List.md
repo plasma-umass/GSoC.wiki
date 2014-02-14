@@ -4,7 +4,7 @@ exciting projects:
   * [Support for a Java API &#x25BC;](#support-for-a-java-api)
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
-  * [Support for a Simulator / Trace Replayer &#x25BC;](#support-for-a-simulator-trace-replayer)
+  * [Support for a Simulator / Trace Replayer &#x25BC;](#support-for-a-simulator--trace-replayer)
 * [Doppio](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio): a *complete* JVM in TypeScript
   * [Improve Doppio's native method interface &#x25BC;](#improve-doppios-native-method-interface)
   * [Interoperability with GWT's JSNI &#x25BC;](#interoperability-with-gwts-jsni)
