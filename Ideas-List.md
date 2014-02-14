@@ -428,15 +428,3 @@ A better solution would to short-circuit the backend to a simulator which provid
      [https://github.com/dbarowy/AutoMan](https://github.com/dbarowy/AutoMan)
 
 -----
-
-# [CheckCell](http://github.com/plasma-umass/DataDebug)
-
-*Checkcell* is a tool used to find input errors in spreadsheets. The
-tool functions as a plugin for Microsoft Excel, written largely in
-C\#.NET.
-
-Spreadsheet errors can have a range of consequences, from the relatively
-benign, like small rounding errors, to the profound, like major losses
-in financial transactions. Using a combination of program analysis and
-statistical hypothesis testing, *Checkcell* flags those input values
-which are likely to cause miscalculations severe enough to lead a user
