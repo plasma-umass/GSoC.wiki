@@ -1,10 +1,8 @@
 We are looking forward to working with students on the following
 exciting projects:
-* [AutoMan](http://www.automan-lang.org): a language for programming with people
-* [CheckCell](http://www.checkcell.org): a "data debugging" plug-in that finds data bugs in spreadsheets
+* [AutoMan](http://www.automan-lang.org)[&#x25BC;](#automan): a language for programming with people
 * [Doppio](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio): a *complete* JVM in TypeScript
 * [BrowserFS](https://github.com/jvilk/browserfs)[&#x25BC;](#browserfs): a full-featured file system in the browser
-* [Synoptic](http://synoptic.googlecode.com): a tool to extract visually informative models from raw logs
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
 
 Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
@@ -269,3 +267,176 @@ The plugin should illustrate control flow of the survey without overwhelming the
 * Background and appreciation for UX concerns
 
 -----
+
+# AutoMan
+
+*AutoMan* is a library that allows programmers to transparently combine
+human expertise with traditional computer programs. This hybrid
+computing platform provides a way to solve many of the hard AI problems,
+such as vision, motion planning, and natural language understanding
+right now. *AutoMan* integrates human-based computation into a standard
+programming language as ordinary function calls, which can be intermixed
+freely with traditional functions. *AutoMan* abstracts away many of the
+issues that make working with human labor challenging, such as
+scheduling, payment, and quality control, letting the programmer focus
+on solving the problem at hand.
+
+*AutoMan* is currently implemented as a Scala library. Scala is a
+relatively new OO/functional language which runs on top of the Java
+Virtual Machine (JVM).
+
+## Ideas
+
+Hybrid human-computer programs are a new and exciting area of research,
+and we have lots of ideas for making the system easier to use, more
+accessible to non-Scala programmers, and more adaptable to the kind of
+workload desired by system builders.
+
+## Support for a Java API
+
+*AutoMan* is implemented as a Scala library and domain-specific language
+(DSL). While we feel that Scala is a great language, we understand that
+many programmers may be deterred by the need to learn a new programming
+language just to use our library.
+
+We would like an intern to build a Java interface to allow non-Scala
+programs to use AutoMan code. This would also allow other JVM
+languages, such as Jython and JRuby to use AutoMan, extending its
+applicability to many new programmers.
+
+### Technical Challenges
+
+*   In principle, Scala is already callable by Java code, however the
+    Scala API was designed with Scala in mind, so using Java will be
+    awkward, as it lacks a few features used extensively by *AutoMan*,
+    such as lambdas. An interested intern will need to be creative to
+    make *AutoMan* both easy and expressive on the Java platform.
+
+### Ideal Skills
+
+* Experience with Java and Scala.
+* Experience with Mechanical Turk.
+* A good eye for elegant API design.
+
+## Support for a Web API
+
+*AutoMan* currently requires programmers to write their applications
+    as persistent server daemons. While *AutoMan* makes this relatively
+    easy, it's a simple fact that interested programmers may not have
+    access to an always-on machine that can operate in this fashion.
+    Instead, we would like *AutoMan* to be available to clients as a web
+    service. Users would then submit jobs to the *AutoMan* web service
+    which are then handled asynchronously from the end-user's program.
+    This frees the programmer to write programs which can then
+    periodically collect completed jobs from the web service.
+
+### Technical Challenges
+
+* The task scheduler and crowdsourcing backend infrastructure will
+    need to be split from the client interface.
+* A RESTful *AutoMan* web API will need to be designed.
+* Users may be wary about sharing their AWS credentials with the
+    party running the *AutoMan* web service. We will need to design a
+    system that either abstracts these details away or securely handles
+    authorizing the web service on the client's behalf.
+
+### Ideal Skills
+
+* Experience with Scala.
+* Experience with REST APIs.
+* Experience with Mechanical Turk.
+
+## Support for Additional Crowd-Labor Backends
+
+*AutoMan* currently uses Mechanical Turk to recruit workers who
+    perform tasks. We would like to expose some additional labor pools
+    to *AutoMan* to allow the system to choose labor that may be more
+    appropriate for the programmer's task. These services vary by labor
+    latency, worker expertise, cost, and worker persistence.
+    Additionally, some of these services attempt to do some of their own
+    quality control, which may complicate interaction with *AutoMan*.
+
+*   ODesk ([https://www.odesk.com/](https://www.odesk.com/))
+*   MobileWorks ([https://www.mobileworks.com/](https://www.mobileworks.com/))
+*   SamaSource ([http://samasource.org](http://samasource.org))
+*   ClickWorker ([http://www.clickworker.com/en](http://www.clickworker.com/en))
+*   ShortTask ([http://shorttask.com/](http://shorttask.com/))
+*   CrowdFlower ([http://crowdflower.com/](http://crowdflower.com/))
+*   Many, many others!
+
+### Technical Challenges
+
+*  Labor recruitment APIs vary widely from service to service. While
+    AutoMan was designed to make it easy to abstract away differences in
+    these services, we may find that our view of the world is too
+    focused on the way Mechanical Turk works.
+*   Our scheduler currently assumes that the programmer only wants to
+    use one service at a time. We would like AutoMan to be able to
+    dynamically choose the backend without requiring the user to specify
+    in advance.
+*   Allowing multiple backends complicates the payment model, since
+    users will need credentials on all of those systems, and the
+    scheduler will need to be aware of possibly different budget
+    constraints for each backend. Making it easy for a programmer to
+    concisely specify these details will be important from a usability
+    standpoint.
+
+### Ideal Skills
+
+* Experience with Scala.
+* Experience with REST APIs.
+* Experience with Mechanical Turk. Experience with other services a BIG plus.
+
+## Support for a Simulator / Trace Replayer
+
+Presently, *AutoMan* programs are cumbersome to debug.  We make heavy use of the sandbox mode for Mechanical Turk.  The basic process works like this:
+
+1. Start an *AutoMan* program with the MTurk **requester sandbox** backend.
+2. Login to the **worker sandbox** backend and perform a HIT.
+3. Repeat #2 using a different sandbox account for each HIT until *AutoMan* is triggered to perform its next action.
+
+We make step 2 a little easier by using a custom web browser that allows us to keep multiple browser sessions open, however this really is a hack.  It would be better if *AutoMan* testing were done entirely locally.
+
+A better solution would to short-circuit the backend to a simulator which provides answers instead.  If we think of the simulator as a library which plays back an *AutoMan* execution trace, then this allows us to do two things:
+
+* Record traces from real executions and play them back in _simulator mode_ to debug *AutoMan* programs.
+* Generate traces from statistical distributions of answers (binomial, multinomial, or categorical distributions, depending on the QuestionType) which we can then replay in _simulator mode_ to both fuzz-test *AutoMan* and to evaluate new quality control schemes.
+
+### Technical Challenges
+
+*  *AutoMan* currently uses a couple databases to store memoized Answers as well as traces for our experiments.  These two should be unified and augmented with the additional information required for trace replay.
+
+### Ideal Skills
+
+* Experience with Scala.
+* Experience using a persistence library with Java/Scala.  We currently use ActiveObjects, which is a lot like the ORM library used in Ruby on Rails.
+* At least a passing knowledge of probability theory.  If you know the difference between drawing a random number from a uniform distribution vs. drawing a number from a normal distribution, then you probably have the requisite knowledge.  If you actually know the difference between binomial, multinomial, and categorial distributions, then PLEASE APPLY NOW.
+* Experience with Mechanical Turk a plus.
+
+### More Information
+
+*   Mechanical Turk API documentation may be found here:
+   [https://developers.google.com/google-apps/spreadsheets/](http://aws.amazon.com/documentation/mturk/)
+*   Documentation for the Mechanical Turk SDK, which AutoMan uses to
+    communicate with MTurk may be found here:
+     [http://aws.amazon.com/code/695](http://aws.amazon.com/code/695)
+*   Information about ActiveObjects: [http://java.net/projects/activeobjects/pages/Home](http://java.net/projects/activeobjects/pages/Home)
+*   Our paper about AutoMan, published at OOPSLA 2012, may be found
+    here:
+    [https://web.cs.umass.edu/publication/details.php?id=2283](http://dl.acm.org/citation.cfm?id=2384663&CFID=153428)
+*  AutoMan code may be found on our GitHub page. Feel free to give it a try!
+     [https://github.com/dbarowy/AutoMan](https://github.com/dbarowy/AutoMan)
+
+-----
+
+# [CheckCell](http://github.com/plasma-umass/DataDebug)
+
+*Checkcell* is a tool used to find input errors in spreadsheets. The
+tool functions as a plugin for Microsoft Excel, written largely in
+C\#.NET.
+
+Spreadsheet errors can have a range of consequences, from the relatively
+benign, like small rounding errors, to the profound, like major losses
+in financial transactions. Using a combination of program analysis and
+statistical hypothesis testing, *Checkcell* flags those input values
+which are likely to cause miscalculations severe enough to lead a user
