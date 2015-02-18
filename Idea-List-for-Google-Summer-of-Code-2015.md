@@ -1,6 +1,6 @@
 # About PLASMA-UMass
 
-The <a href="http://plasma.cs.umass.edu/" target="_blank">PLASMA Lab at the University of Massachusetts</a> is a research lab that explores ways to make programming languages <a href="http://queue.acm.org/detail.cfm?id=2333133" target="_blank">faster, safer, and easier to use</a>.  Our research appears in top CS publications such as <a href="http://conferences.inf.ed.ac.uk/pldi2014/" target="_blank">PLDI</a>, <a href="http://2014.splashcon.org/track/oopsla2014" target="_blank">OOPSLA</a>, <a href="http://asplos13.rice.edu/" target="_blank">ASPLOS</a>, <a href="http://2014.icse-conferences.org/" target="_blank">ICSE</a>, and <a href="http://ase2014.org/" target="_blank">ASE</a> and has won numerous awards, most recently, <a href="http://www.nsf.gov/news/news_summ.jsp?cntn_id=133191&org=NSF" target="_blank">best paper at OOPSLA 2014 for our SurveyMan project</a> and <a href="http://pldi14-aec.cs.brown.edu/" target="_blank">distinguished artifact at PLDI 2014 for our Doppio project</a>.  AutoMan was also recently selected to appear in the *Research Highlights* section of *Communications of the ACM*.
+The <a href="http://plasma.cs.umass.edu/" target="_blank">PLASMA Lab at the University of Massachusetts</a> is a research lab that explores ways to make programming languages <a href="http://queue.acm.org/detail.cfm?id=2333133" target="_blank">faster, safer, and easier to use</a>.  Our research appears in top CS publications such as <a href="http://conferences.inf.ed.ac.uk/pldi2014/" target="_blank">PLDI</a>, <a href="http://2014.splashcon.org/track/oopsla2014" target="_blank">OOPSLA</a>, <a href="http://asplos13.rice.edu/" target="_blank">ASPLOS</a>, <a href="http://2014.icse-conferences.org/" target="_blank">ICSE</a>, and <a href="http://ase2014.org/" target="_blank">ASE</a> and has won numerous awards, most recently, <a href="http://www.nsf.gov/news/news_summ.jsp?cntn_id=133191&org=NSF" target="_blank">best paper at OOPSLA 2014 for our SurveyMan project</a> and <a href="http://pldi14-aec.cs.brown.edu/" target="_blank">distinguished artifact at PLDI 2014 for our Doppio project</a>.  Our <a href="http://dl.acm.org/citation.cfm?id=2384663" target="_blank">paper on the AutoMan project</a> was also recently selected to appear in the *Research Highlights* section of *Communications of the ACM*.
 
 We are looking to recruit talented GSoC students to help us push the state-of-the-art in programming language design and implementation.  We plan to merge all code contributed by GSoC students into our open source projects for dissemination to the general public.  Whenever relevant, we gratefully acknowledge \[<a href="http://dl.acm.org/citation.cfm?id=2660207" target="_blank">1</a>,<a href="http://dl.acm.org/citation.cfm?id=2594293" target="_blank">2</a>\] the work of our GSoC students in peer-reviewed scientific reports.
 
@@ -62,22 +62,9 @@ We have a large number of ideas, but only a few developers on the project to imp
 
 ## Improve a Python interpreter using Doppio
 
-DoppioJVM is a Java Virtual Machine implementation that uses Doppio. Now, we want to build a Python implementation that uses Doppio!
-
-We have the beginnings of a Python interpreter written in JavaScript, but it does not use all of Doppio's resources and is limited to trivial programs. This project would involve changing the interpreter to use Doppio's threads.
-
-If the student finishes migrating the interpreter to use Doppio's threads, then he/she will work on general accuracy improvements to improve the interpreter's compatibility with Python programs.
-
-Throughout this process, the student will work directly with the main architect of Doppio, who will make any changes needed to support Python to core Doppio functionality.
-
 ### Technical Challenges
 
-You will need to become very familiar with the basic design of a language interpreter, and will need to investigate how [Python bytecode](http://security.coverity.com/blog/2014/Nov/understanding-python-bytecode.html) works. Note that [the bytecode is different from Python itself](http://akaptur.com/blog/2013/11/15/introduction-to-the-python-interpreter/)! Internally, Python compiles Python code into bytecode, and then it runs the bytecode.
-
 ### Ideal Skills
-
-* Familiarity with Python
-* Familiarity with basic bytecode-based language interpreter design
 
 ## Generalize Doppio network socket support
 
@@ -90,8 +77,6 @@ This work would take the existing socket support, and:
 * Move it into a separate library.
 * Implement a relevant portion of the [Node Socket API](http://nodejs.org/api/net.html#net_class_net_socket) using WebSockets.
 * Change DoppioJVM's networking implementation to use this library.
-
-Once these changes are done, we can experiment with running various Node packages in the browser using the new socket support and other Doppio functionality! :)
 
 If the student accomplishes the above quickly, we can also examine the possibility of implementing TCP over the new WebRTC standard to allow web browsers to talk directly to one another.
 
@@ -119,7 +104,7 @@ Our target users are social scientists and market researchers. These populations
 
 ## R Interface
 
-R is the lingua franca of programming languages for statistical analyses in the social sciences.  Right now, to use SurveyMan results in an R analysis, a user must run SurveyMan, feed the results into R, and perform their analysis separately.  This is especially cumbersome if a user wants to monitor a survey's progress in an R program.  We that think by allowing users to encode surveys and interoperate with SurveyMan  directly in R, we can greatly simplify this process, making SurveyMan much more appealing to the large base of R programmers in the social sciences.
+R is the lingua franca of programming languages for statistical analyses in the social sciences.  Right now, to use SurveyMan results in an R analysis, a user must run SurveyMan, feed the results into R as a CSV, and perform the analysis separately.  This process is particularly cumbersome when a user wants to monitor a survey's progress as it runs.  By allowing users to encode SurveyMan surveys *in the R programming language*, we can improve the integration, making SurveyMan more appealing to the large base of R programmers in the social sciences.
 
 ### Technical Challenges
 
