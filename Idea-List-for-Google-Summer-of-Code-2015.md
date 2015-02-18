@@ -66,7 +66,7 @@ DoppioJVM is a Java Virtual Machine implementation that uses Doppio. Now, we wan
 
 We have the beginnings of a Python interpreter written in JavaScript, but it does not use all of Doppio's resources and is limited to trivial programs. This project would involve changing the interpreter to use Doppio's threads.
 
-If the student finishes migrating the interpreter to use Doppio's thread, then he/she will work on general accuracy improvements to improve the interpreter's compatibility with Python programs.
+If the student finishes migrating the interpreter to use Doppio's threads, then he/she will work on general accuracy improvements to improve the interpreter's compatibility with Python programs.
 
 Throughout this process, the student will work directly with the main architect of Doppio, who will make any changes needed to support Python to core Doppio functionality.
 
