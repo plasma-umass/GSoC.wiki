@@ -16,7 +16,7 @@ We've prepared the following list of projects that are of most interest to us.  
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
 * [Doppio/DoppioJVM](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio-doppiojvm): brings conventional programming languages (e.g. Java) to the browser
   * [Improve a Python interpreter using Doppio &#x25BC;](#improve-a-python-interpreter-using-doppio)
-  * [Move socket support into separate library. &#x25BC;](#move-socket-support-into-separate-library)
+  * [Generalize Doppio network socket support &#x25BC;](#generalize-doppio-network-socket-support)
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
   * [R Interface &#x25BC;](#r-interface)
 
@@ -66,11 +66,11 @@ We have a large number of ideas, but only a few developers on the project to imp
 
 ### Ideal Skills
 
-## Move socket support into separate library.
+## Generalize Doppio network socket support
 
 During the summer of 2013, we had an excellent Google Summer of Code student implement Java's TCP socket API for DoppioJVM using WebSockets. As a result, DoppioJVM can communicate over the network to other programs.
 
-However, this work is tightly coupled with DoppioJVM itself. As a result, it cannot be reused for other language implementations or from within JavaScript easily.
+However, this work is tightly coupled with DoppioJVM itself. As a result, it cannot be reused for other language implementations that use Doppio or from within JavaScript easily.
 
 This work would take the existing socket support, and:
 
