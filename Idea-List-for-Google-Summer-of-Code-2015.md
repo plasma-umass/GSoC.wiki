@@ -2,10 +2,8 @@ We are looking forward to working with students on the following
 exciting projects:
 * [AutoMan](http://www.automan-lang.org)[&#x25BC;](#automan): a language for programming with people
   * [AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA &#x25BC;](#automan-monitoring-and-debugging-plugin-for-intellij-idea)
-  * [Support for a Java API &#x25BC;](#support-for-a-java-api)
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
-  * [Support for a Simulator / Trace Replayer &#x25BC;](#support-for-a-simulator--trace-replayer)
 * [Doppio](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio): a *complete* JVM in TypeScript
   * [Improve Doppio's native method interface &#x25BC;](#improve-doppios-native-method-interface)
   * [Interoperability with GWT's JSNI &#x25BC;](#interoperability-with-gwts-jsni)
@@ -227,32 +225,6 @@ For reference, we have an initial prototype, built as a web interface instead of
 * Experience using a debugger, like [GDB](http://www.gnu.org/software/gdb/) or the one present in IntelliJ IDEA.  Experience using a visual debugging tool like [GNU DDD](http://www.gnu.org/software/ddd/) a major plus.
 * An interest in creative information display.
 
-## Support for a Java API
-
-*AutoMan* is implemented as a Scala library and domain-specific language
-(DSL). While we feel that Scala is a great language, we understand that
-many programmers may be deterred by the need to learn a new programming
-language just to use our library.
-
-We would like an intern to build a Java interface to allow non-Scala
-programs to use AutoMan code. This would also allow other JVM
-languages, such as Jython and JRuby to use AutoMan, extending its
-applicability to many new programmers.
-
-### Technical Challenges
-
-*   In principle, Scala is already callable by Java code, however the
-    Scala API was designed with Scala in mind, so using Java will be
-    awkward, as it lacks a few features used extensively by *AutoMan*,
-    such as lambdas. An interested intern will need to be creative to
-    make *AutoMan* both easy and expressive on the Java platform.
-
-### Ideal Skills
-
-* Experience with Java and Scala.
-* Experience with Mechanical Turk.
-* A good eye for elegant API design.
-
 ## Support for a Web API
 
 *AutoMan* currently requires programmers to write their applications
@@ -321,32 +293,6 @@ applicability to many new programmers.
 * Experience with Scala.
 * Experience with REST APIs.
 * Experience with Mechanical Turk. Experience with other services a BIG plus.
-
-## Support for a Simulator / Trace Replayer
-
-Presently, *AutoMan* programs are cumbersome to debug.  We make heavy use of the sandbox mode for Mechanical Turk.  The basic process works like this:
-
-1. Start an *AutoMan* program with the MTurk **requester sandbox** backend.
-2. Login to the **worker sandbox** backend and perform a HIT.
-3. Repeat #2 using a different sandbox account for each HIT until *AutoMan* is triggered to perform its next action.
-
-We make step 2 a little easier by using a custom web browser that allows us to keep multiple browser sessions open, however this really is a hack.  It would be better if *AutoMan* testing were done entirely locally.
-
-A better solution would to short-circuit the backend to a simulator which provides answers instead.  If we think of the simulator as a library which plays back an *AutoMan* execution trace, then this allows us to do two things:
-
-* Record traces from real executions and play them back in _simulator mode_ to debug *AutoMan* programs.
-* Generate traces from statistical distributions of answers (binomial, multinomial, or categorical distributions, depending on the QuestionType) which we can then replay in _simulator mode_ to both fuzz-test *AutoMan* and to evaluate new quality control schemes.
-
-### Technical Challenges
-
-*  *AutoMan* currently uses a couple databases to store memoized Answers as well as traces for our experiments.  These two should be unified and augmented with the additional information required for trace replay.
-
-### Ideal Skills
-
-* Experience with Scala.
-* Experience using a persistence library with Java/Scala.  We currently use ActiveObjects, which is a lot like the ORM library used in Ruby on Rails.
-* At least a passing knowledge of probability theory.  If you know the difference between drawing a random number from a uniform distribution vs. drawing a number from a normal distribution, then you probably have the requisite knowledge.  If you actually know the difference between binomial, multinomial, and categorial distributions, then PLEASE APPLY NOW.
-* Experience with Mechanical Turk a plus.
 
 ### More Information
 
