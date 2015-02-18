@@ -113,22 +113,24 @@ You will also need to become familiar with how DoppioJVM's native methods work i
 
 SurveyMan is a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale. We provide support for deploying web surveys on crowdsourcing platforms (such as Mechanical Turk) and locally hosted servers.
 
-Our target users are social scientists and market researchers. These populations have varying expected technical skill and preferred tools, which must be addressed in the SurveyMan front end.
+Our target users are social scientists and market researchers. These populations have varying expected technical skill and preferred tools.  SurveyMan reduces the burden of writing and deploying surveys for these users.
 
 # Ideas
 
 ## R Interface
 
-R has become the lingua franca of statistical analyses in the social sciences. Currently a user must run SurveyMan in a separate process and query a results file if she is interested in intermediate results. In R, this means that she must continually reload her dataframe from a file to update her analyses, which may cause re-computation of expensive functions data. Since the rate of survey response varies widely depending upon the backend and the nature of the survey, it would be beneficial to communicate with the SurveyMan runtime system directly.
+R is the lingua franca of programming languages for statistical analyses in the social sciences.  Right now, to use SurveyMan results in an R analysis, a user must run SurveyMan, feed the results into R, and perform their analysis separately.  This is especially cumbersome if a user wants to monitor a survey's progress in an R program.  We that think by allowing users to encode surveys and interoperate with SurveyMan  directly in R, we can greatly simplify this process, making SurveyMan much more appealing to the large base of R programmers in the social sciences.
 
 ### Technical Challenges
 
-The SurveyMan runtime system runs on the JVM, which may make it difficult to communicate with R. The developer will also have to consider the usability of an R interface. We currently have a Python interface in development, which can be used as a model for how a typical user might interact with the system.
+* The SurveyMan runtime system runs on the Java Virtual Machine, and external code needs to be called using the <a href="http://docs.oracle.com/javase/7/docs/technotes/guides/jni/index.html" target="_blank">Java Native Interface</a>.  Likewise, R has its own runtime and <a href="http://cran.r-project.org/doc/manuals/R-exts.html" target="_blank">native interface</a>.  These two runtimes will need to be glued together using C, and then hooked into SurveyMan using Java.
+* We will need to design an API for R users.  We would like this interface to be more than just functional.  We want it to be easy to use.  We have a prototype interface in development for Python, which could be used as a model, but we are open to suggestions.
 
 ### Ideal Skills
 
-* Experience writing R libraries
-* Network programming
+* C/C++, Java, and R programming experience
+* Experience writing R libraries is a plus, but not required
+* An interest in designing easy-to-use programming abstractions
 
 -----
 
