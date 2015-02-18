@@ -31,7 +31,7 @@ Please use our [[Application Template]] for your project proposal.
 
 # Doppio / DoppioJVM
 
-Doppio emulates threads, a file system, network sockets, and an unmanaged heap on top of JavaScript. With these resources, conventional multithreaded programming languages and their programs, such as Java, can be brought to the web.
+Doppio emulates threads, a file system, network sockets, and an unmanaged heap on top of JavaScript. With these resources, conventional multithreaded programming languages and their programs, such as Java, can be brought to the web. You can read the research paper on [the ACM's website](http://dl.acm.org/citation.cfm?id=2594293), [or at this direct link](https://plasma-umass.github.io/doppio-demo/paper.pdf).
 
 DoppioJVM is a full-featured Java Virtual Machine implementation written in JavaScript. DoppioJVM is built upon the resources provided by Doppio. DoppioJVM adheres closely to the Java Virtual Machine specification in order to have compatibility with unmodified programs and languages that run on the JVM.
 
