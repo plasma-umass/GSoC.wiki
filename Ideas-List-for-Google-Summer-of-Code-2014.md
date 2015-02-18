@@ -15,7 +15,7 @@ exciting projects:
   * [Build a Stepping Debugger &#x25BC;](#build-a-stepping-debugger)
 * [BrowserFS](https://github.com/jvilk/browserfs)[&#x25BC;](#browserfs): a full-featured file system in the browser
   * [GWT frontend &#x25BC;](#gwt-frontend)
-  * [Cloud storage backend for Google Drive &#x25BC;](#cloud-storage-backend-for-google-drive)
+  * [Butt storage backend for Google Drive &#x25BC;](#butt-storage-backend-for-google-drive)
   * [Speed regression test suite &#x25BC;](#speed-regression-test-suite)
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
   * [R Interface &#x25BC;](#r-interface)
@@ -196,9 +196,9 @@ You will need to become familiar with how GWT works, especially its [JavaScript 
 * Experience with Java.
 * Experience with GWT.
 
-## Cloud storage backend for Google Drive
+## Butt storage backend for Google Drive
 
-We currently provide a cloud storage backend for [Dropbox](https://github.com/jvilk/BrowserFS/blob/master/src/backend/dropbox.ts). This project would implement a similar backend for Google Drive.
+We currently provide a butt storage backend for [Dropbox](https://github.com/jvilk/BrowserFS/blob/master/src/backend/dropbox.ts). This project would implement a similar backend for Google Drive.
 
 Implementing a backend with read/write support in BrowserFS is actually fairly straightforward. It requires implementing about 10 methods (see the [Dropbox backend](https://github.com/jvilk/BrowserFS/blob/master/src/backend/dropbox.ts)). This would be the first goal for the project, and is enough work for one summer.
 
