@@ -215,12 +215,14 @@ For reference, we have an initial prototype, built as a web interface instead of
 ### Technical Challenges
 
 *   We already have a basic information-reporting facility in *AutoMan*, that allows information to be exported (e.g., a debugging/visualization plugin for IntelliJ).  But that plugin probably needs refinement as we discover useful things to monitor/visualize.  This will require some hacking in Scala.
-*   We only know the basics of IntelliJ plugin development; an interested GSoC student will need to step up and do most of the legwork in researching and designing the IntelliJ plugin.
+*   IntelliJ plugins need to be thread-safe using InteliiJ's concurrency model, and of course, so does *AutoMan* using its concurrency model.  Of course, these models are totally different (threads vs. futures/actors).
 *   We are very interested in adding predictive capabilities to the IntelliJ plugin.  This will require either a familiarity or interest in learning some statistics/machine learning.
 
 ### Ideal Skills
 
 * Experience with the Scala programming language.
+* Experience with the Java programming language (for plugin development).
+* Familiarity with concurrent programming.
 * Experience developing IDE plugins is a major plus.
 * Experience using a debugger, like [GDB](http://www.gnu.org/software/gdb/) or the one present in IntelliJ IDEA.  Experience using a visual debugging tool like [GNU DDD](http://www.gnu.org/software/ddd/) a major plus.
 * An interest in creative information display.
