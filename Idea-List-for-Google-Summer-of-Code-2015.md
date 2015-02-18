@@ -8,7 +8,7 @@ We are looking to recruit talented GSoC students to help us push the state-of-th
 
 #Ideas
 
-We've prepared the following list of projects that are of most interest to us.  Students may also propose their own variations on these proposals:
+We've prepared the following list of projects that are of most interest to us.  Students may also propose their own variations on these projects:
 
 * [AutoMan](http://www.automan-lang.org)[&#x25BC;](#automan): a language for programming with people
   * [AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA &#x25BC;](#automan-monitoring-and-debugging-plugin-for-intellij-idea)
