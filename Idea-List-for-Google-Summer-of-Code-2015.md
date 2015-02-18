@@ -14,10 +14,9 @@ We've prepared the following list of projects that are of most interest to us.  
   * [AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA &#x25BC;](#automan-monitoring-and-debugging-plugin-for-intellij-idea)
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
-* [Doppio](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio): a *complete* JVM in TypeScript
+* [Doppio/DoppioJVM](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio-doppiojvm): brings conventional programming languages (e.g. Java) to the browser
+  * [Improve a Python interpreter using Doppio &#x25BC;](#improve-a-python-interpreter-using-doppio)
   * [Move socket support into separate library. &#x25BC;](#move-socket-support-into-separate-library)
-  * [Interoperability with GWT's JSNI &#x25BC;](#interoperability-with-gwts-jsni)
-  * [Build a Stepping Debugger &#x25BC;](#build-a-stepping-debugger)
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
   * [R Interface &#x25BC;](#r-interface)
 
@@ -30,11 +29,24 @@ Please use our [[Application Template]] for your project proposal.
 
 -----
 
-# Doppio
+# Doppio / DoppioJVM
 
-Doppio is a full-featured Java Virtual Machine interpreter written in TypeScript, a typed dialect of JavaScript, that runs in the browser. It adheres closely to the Java Virtual Machine specification in order to have compatibility with unmodified programs and languages that run on the JVM.
+Doppio emulates threads, a file system, network sockets, and an unmanaged heap on top of JavaScript. With these resources, conventional multithreaded programming languages and their programs, such as Java, can be brought to the web.
 
-Because Doppio is written and maintained by a very small team, your Google Summer of Code project has the possibility of making a large impact on our users. You will also have the ability to poke at portions of the code base not directly relevant to your project, if you wish. Previous GSoC students have improved our build process and fixed bugs that weren't directly related to their projects.
+DoppioJVM is a full-featured Java Virtual Machine implementation written in JavaScript. DoppioJVM is built upon the resources provided by Doppio. DoppioJVM adheres closely to the Java Virtual Machine specification in order to have compatibility with unmodified programs and languages that run on the JVM.
+
+Because Doppio and DoppioJVM are written and maintained by a very small team, your Google Summer of Code project has the possibility of making a large impact on our users. You will also have the ability to poke at portions of the code base not directly relevant to your project, if you wish. Previous GSoC students have improved our build process and fixed bugs that weren't directly related to their projects.
+
+Users of Doppio / DoppioJVM:
+* [CodeMoo](https://codemoo.org/): Teaches children how to program in Java through interactive games.
+* [MS-DOS Software Library @ Internet Archive](http://archive.org/details/softwarelibrary_msdos_games/v2): Emulates MS-DOS applications and games in your browser.
+* [DoppioJVM Demo](http://doppiojvm.org/): Our demo of DoppioJVM, which lets you interact with our JVM through a familiar terminal interface.
+
+### Note
+
+Currently, Doppio and DoppioJVM share the same [GitHub repository](https://github.com/plasma-umass/doppio), and components of the two are a bit intertwined. We are planning to disambiguate the two by breaking out components of Doppio into separate libraries.
+
+For example, Doppio's file system is already broken out into the library [BrowserFS](https://github.com/jvilk/browserfs). There's an idea below that does the same with Doppio's network sockets.
 
 ### Ideal Skills
 
@@ -42,83 +54,43 @@ These skills apply to all of the ideas below.
 
 * Experience with JavaScript (We use [TypeScript](http://www.typescriptlang.org/), but it maps directly into JavaScript. You'll quickly learn to love it. :) )
 * Experience with Java
-* The ability to recover from terrible unexpected surprises lurking in the deep dark of most complex systems (this includes the JVM specification, the Java Class Library, and Doppio itself).
+* The ability to recover from terrible unexpected surprises lurking in the deep dark of most complex systems (we'll be there for emotional support).
 
 # Ideas
 
 We have a large number of ideas, but only a few developers on the project to implement them. Below, we list the most significant ideas that are currently on our wishlist. Outside of this list, there are a million different directions in which you can take your project; Doppio opens the door to many possibilities!
 
+## Improve a Python interpreter using Doppio
+
+### Technical Challenges
+
+### Ideal Skills
+
 ## Move socket support into separate library.
 
-During the summer of 2013, we had an excellent Google Summer of Code student implement Java's TCP socket API in Doppio using WebSockets. As a result, Doppio can communicate over the network to other programs.
+During the summer of 2013, we had an excellent Google Summer of Code student implement Java's TCP socket API for DoppioJVM using WebSockets. As a result, DoppioJVM can communicate over the network to other programs.
 
-However, this work is tightly coupled with Doppio itself. As a result, it cannot be reused for other language implementations or from within JavaScript easily.
+However, this work is tightly coupled with DoppioJVM itself. As a result, it cannot be reused for other language implementations or from within JavaScript easily.
 
 This work would take the existing socket support, and:
 
 * Move it into a separate library.
 * Implement a relevant portion of the [Node Socket API](http://nodejs.org/api/net.html#net_class_net_socket) using WebSockets.
-* Change Doppio's networking implementation to use this library.
+* Change DoppioJVM's networking implementation to use this library.
+
+If the student accomplishes the above quickly, we can also examine the possibility of implementing TCP over the new WebRTC standard to allow web browsers to talk directly to one another.
 
 ### Technical Challenges
 
 You will need to become very familiar with Node's socket API, including any odd corner cases or design decisions. Ideally, your implementation will be able to reuse any existing unit tests present in the NodeJS source code.
 
-You will also need to become familiar with how Doppio's native methods work in order to reimplement the needed methods in terms of the new library.
+You will also need to become familiar with how DoppioJVM's native methods work in order to reimplement the needed methods in terms of the new library.
 
 ### Ideal Skills
 
 * Familiarity with TCP sockets.
 * Familiarity with WebSockets, and how they differ from vanilla TCP connections.
 * Experience using Node, especially the Socket API.
-
-## Interoperability with GWT's JSNI
-
-GWT is the [Google Web Toolkit](http://www.gwtproject.org/). GWT compiles Java code directly to JavaScript. Unlike Doppio, GWT does not provide programs with operating system abstractions such as the file system or network sockets. GWT also does not support running existing Java software, multithreaded code, or simulating synchronous blocking Java APIs in terms of the asynchronous APIs available in the browser.
-
-However, GWT has a fairly extensive standard library, and a well documented interface for crossing the Java<->JavaScript boundary called the [JSNI](http://www.gwtproject.org/doc/latest/DevGuideCodingBasicsJSNI.html).
-
-This project would involve:
-
-* Investigating the feasibility of supporting JSNI methods in Doppio.
-* Proposing an architecture for calling JSNI methods from Doppio.
-* Implementing this architecture in Doppio.
-
-### Technical Challenges
-
-You will need to learn the difference between how Doppio's native methods work, and how GWT's native methods work. You will also need to reconcile differences between how Doppio and GWT represent Java objects in JavaScript, and write functionality to convert between the two.
-
-It is also entirely possible that supporting JSNI in its full generality is too much for a summer project. You will need to take responsibility for determining how much of the problem that you can bite off in one summer.
-
-### Ideal Skills
-
-* Familiarity with JavaScript data structures, features, and limitations.
-* Familiarity with how language implementations represent objects in the language at a low level.
-
-## Build a Stepping Debugger
-
-Doppio lacks any sophisticated debugging support. Whenever we discover a bug or odd behavior, we need to creatively set breakpoints in a JavaScript debugger to isolate the issue, which takes much longer than it should.
-
-This project would implement a stepping debugger in Doppio. Meaning, a Doppio developer will be able to specify a location that Doppio should pause execution on, and then step through the bytecode instructions -- one by one.
-
-The interface would be a web page, and should display information that debuggers typically present, e.g.:
-
-* Information about the *stack* (methods on the stack, local variables, etc.)
-* Information about the *current method* (current bytecode instruction, instructions in the method, etc.)
-* Information about *objects* referenced from the stack / classes / etc.
-* Information about *other threads* that are currently executing.
-
-Since completing this project would likely take longer than a summer, the student will determine a part of this project to tackle over the summer. We suggest focusing on the interface and how you present the data before implementing the actual stepping debugger.
-
-### Technical Challenges
-
-The main challenge to this work is *not* that it requires significant changes to Doppio. The main challenge is actually collecting and presenting all of the information required to make the debugger useful. Doppio exposes all of the information required for this interface, but the student will need to learn how to collect this into one place and present it effectively.
-
-### Ideal Skills
-
-* Experience with debuggers and their typical user interface.
-* Web development skills, especially having an eye for clearly presenting data.
-* Familiarity with programming language implementation.
 
 -----
 
