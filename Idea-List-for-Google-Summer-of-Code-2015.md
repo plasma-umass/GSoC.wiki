@@ -1,7 +1,7 @@
 We are looking forward to working with students on the following
 exciting projects:
 * [AutoMan](http://www.automan-lang.org)[&#x25BC;](#automan): a language for programming with people
-  * [Write a debugger plugin for IntelliJ IDEA &#x25BC;](#automan-intellij-plugin)
+  * [AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA &#x25BC;](#automan-intellij-plugin)
   * [Support for a Java API &#x25BC;](#support-for-a-java-api)
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
@@ -206,7 +206,7 @@ and we have lots of ideas for making the system easier to use, more
 accessible to non-Scala programmers, and more adaptable to the kind of
 workload desired by system builders.
 
-## Build an AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA
+## AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA
 
 *AutoMan* allows programmers to write sophisticated human-computer programs that look very much like ordinary Scala programs.  Nonetheless, humans behave very differently than computers, and sometimes defy a programmer's expectations.  When a human-computer program is in the early stages of its development, it is often helpful to be able to monitor and debug that program as it executes so that further refinements can be made.  While AutoMan produces copious status messages on STDERR, these messages are hard to understand, especially for programs that manage hundreds or thousands of workers.
 
