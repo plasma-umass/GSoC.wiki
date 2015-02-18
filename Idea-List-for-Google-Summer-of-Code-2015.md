@@ -5,10 +5,8 @@ exciting projects:
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
 * [Doppio](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio): a *complete* JVM in TypeScript
-  * [Improve Doppio's native method interface &#x25BC;](#improve-doppios-native-method-interface)
-  * [Interoperability with GWT's JSNI &#x25BC;](#interoperability-with-gwts-jsni)
-  * [Java 7/8 Support &#x25BC;](#java-78-support)
   * [Move socket support into separate library. &#x25BC;](#move-socket-support-into-separate-library)
+  * [Interoperability with GWT's JSNI &#x25BC;](#interoperability-with-gwts-jsni)
   * [Build a Stepping Debugger &#x25BC;](#build-a-stepping-debugger)
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
   * [R Interface &#x25BC;](#r-interface)
@@ -40,71 +38,6 @@ These skills apply to all of the ideas below.
 
 We have a large number of ideas, but only a few developers on the project to implement them. Below, we list the most significant ideas that are currently on our wishlist. Outside of this list, there are a million different directions in which you can take your project; Doppio opens the door to many possibilities!
 
-## Improve Doppio's native method interface
-
-When you run a Java program, it interacts with classes in the Java Class Library that are mostly written directly in Java. However, a small portion of methods in the Java Class Library are actually written in C++. Doppio must reimplement these methods directly in JavaScript.
-
-Currently, all of these native methods [live in one file](https://github.com/int3/doppio/blob/master/src/natives.ts), which works fine for now. However, a number of users want to be able to write their *own* native methods for the programs they run on Doppio. Right now, these users must fork Doppio and modify the `natives.ts` file directly. This is not a good solution.
-
-This project would:
-* Propose a way to break up the `natives.ts` file into modules.
-* Propose a way to allow users to specify their own native method modules.
-* Implement this modular system.
-* Migrate Doppio's `natives.ts` file to this modular system.
-
-### Technical Challenges
-
-You will need to learn how Doppio invokes native methods living in the `natives.ts` file, including how we deal with asynchronous browser operations that may need to occur in the middle of these methods. You may also need to integrate your module system into the classloader to allow Doppio to lazily load native method modules as they are required.
-
-### Ideal Skills
-
-* General understanding of how virtual machines work.
-* Understanding of how asynchronous (callback-based) web browser APIs work.
-
-## Interoperability with GWT's JSNI
-
-GWT is the [Google Web Toolkit](http://www.gwtproject.org/). GWT compiles Java code directly to JavaScript. Unlike Doppio, GWT does not provide programs with operating system abstractions such as the file system or network sockets. GWT also does not support running existing Java software, multithreaded code, or simulating synchronous blocking Java APIs in terms of the asynchronous APIs available in the browser.
-
-However, GWT has a fairly extensive standard library, and a well documented interface for crossing the Java<->JavaScript boundary called the [JSNI](http://www.gwtproject.org/doc/latest/DevGuideCodingBasicsJSNI.html).
-
-This project would involve:
-
-* Investigating the feasibility of supporting JSNI methods in Doppio.
-* Proposing an architecture for calling JSNI methods from Doppio.
-* Implementing this architecture in Doppio.
-
-### Technical Challenges
-
-You will need to learn the difference between how Doppio's native methods work, and how GWT's native methods work. You will also need to reconcile differences between how Doppio and GWT represent Java objects in JavaScript, and write functionality to convert between the two.
-
-It is also entirely possible that supporting JSNI in its full generality is too much for a summer project. You will need to take responsibility for determining how much of the problem that you can bite off in one summer.
-
-### Ideal Skills
-
-* Familiarity with JavaScript data structures, features, and limitations.
-* Familiarity with how language implementations represent objects in the language at a low level.
-
-## Java 7/8 Support
-
-Doppio currently implements the Java Virtual Machine as described in [The Java Virtual Machine Specification, Second Edition](http://docs.oracle.com/javase/specs/jvms/se5.0/html/VMSpecTOC.doc.html). In order to support Java 7 and Java 8, it will need to update to [The Java Virtual Machine Specification Java SE 7 Edition](http://docs.oracle.com/javase/specs/jvms/se7/html/index.html).
-
-To do this completely, you would need to:
-* Add support for the new `invokedynamic` opcode.
-* Add support for new items in the `ConstantPool`.
-* Migrate our existing native methods for the Java 6 Java Class Library to the Java 7 or Java 8 Java Class Library.
-* Identify any other areas of the JVM that need to be altered to support the updated version of the JVM.
-
-In reality, we expect a GSoC project to identify a portion of this upgrade that can be implemented over the summer without breaking compatibility with Java 6.
-
-### Technical Challenges
-
-You will need to become intimately familiar with Doppio's control flow (method calls, exceptions, native methods, etc) and the differences between the JVM versions.
-
-### Ideal Skills
-
-* Familiarity with how language runtime systems and/or virtual machines operate.
-* Ability to understand the technical writing contained in the JVM Specification (it takes a bit to get used to).
-
 ## Move socket support into separate library.
 
 Over the last summer, we had an excellent Google Summer of Code student implement Java's TCP socket API in Doppio using WebSockets. As a result, Doppio can communicate over the network to other programs.
@@ -128,6 +61,29 @@ You will also need to become familiar with how Doppio's native methods work in o
 * Familiarity with TCP sockets.
 * Familiarity with WebSockets, and how they differ from vanilla TCP connections.
 * Experience using Node, especially the Socket API.
+
+## Interoperability with GWT's JSNI
+
+GWT is the [Google Web Toolkit](http://www.gwtproject.org/). GWT compiles Java code directly to JavaScript. Unlike Doppio, GWT does not provide programs with operating system abstractions such as the file system or network sockets. GWT also does not support running existing Java software, multithreaded code, or simulating synchronous blocking Java APIs in terms of the asynchronous APIs available in the browser.
+
+However, GWT has a fairly extensive standard library, and a well documented interface for crossing the Java<->JavaScript boundary called the [JSNI](http://www.gwtproject.org/doc/latest/DevGuideCodingBasicsJSNI.html).
+
+This project would involve:
+
+* Investigating the feasibility of supporting JSNI methods in Doppio.
+* Proposing an architecture for calling JSNI methods from Doppio.
+* Implementing this architecture in Doppio.
+
+### Technical Challenges
+
+You will need to learn the difference between how Doppio's native methods work, and how GWT's native methods work. You will also need to reconcile differences between how Doppio and GWT represent Java objects in JavaScript, and write functionality to convert between the two.
+
+It is also entirely possible that supporting JSNI in its full generality is too much for a summer project. You will need to take responsibility for determining how much of the problem that you can bite off in one summer.
+
+### Ideal Skills
+
+* Familiarity with JavaScript data structures, features, and limitations.
+* Familiarity with how language implementations represent objects in the language at a low level.
 
 ## Build a Stepping Debugger
 
