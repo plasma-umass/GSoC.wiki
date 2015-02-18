@@ -1,7 +1,7 @@
 We are looking forward to working with students on the following
 exciting projects:
 * [AutoMan](http://www.automan-lang.org)[&#x25BC;](#automan): a language for programming with people
-  * [AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA &#x25BC;](#automan-intellij-plugin)
+  * [AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA &#x25BC;](#automan-monitoring-and-debugging-plugin-for-intellij-idea)
   * [Support for a Java API &#x25BC;](#support-for-a-java-api)
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
