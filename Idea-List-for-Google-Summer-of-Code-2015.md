@@ -298,6 +298,7 @@ For reference, we have an initial prototype, built as a web interface instead of
 
 ### More Information
 
+*   Plugin development information for IntelliJ IDEA: [https://confluence.jetbrains.com/display/IDEADEV/PluginDevelopment](https://confluence.jetbrains.com/display/IDEADEV/PluginDevelopment)
 *   Mechanical Turk API documentation may be found here:
    [https://developers.google.com/google-apps/spreadsheets/](http://aws.amazon.com/documentation/mturk/)
 *   Documentation for the Mechanical Turk SDK, which AutoMan uses to
