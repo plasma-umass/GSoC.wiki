@@ -208,11 +208,24 @@ workload desired by system builders.
 
 ## AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA
 
-*AutoMan* allows programmers to write sophisticated human-computer programs that look very much like ordinary Scala programs.  Nonetheless, humans behave very differently than computers, and sometimes defy a programmer's expectations.  When a human-computer program is in the early stages of its development, it is often helpful to be able to monitor and debug that program as it executes so that further refinements can be made.  While AutoMan produces copious status messages on STDERR, these messages are hard to understand, especially for programs that manage hundreds or thousands of workers.
+*AutoMan* allows programmers to write sophisticated human-computer programs that look very much like ordinary Scala programs.  Nonetheless, humans behave very differently than computers, and sometimes defy a programmer's expectations.  When a human-computer program is in the early stages of its development, it is often helpful to be able to monitor and debug that program as it executes so that further refinements can be made.  While *AutoMan* produces copious status messages on STDERR, these messages are hard to understand, especially for programs that manage hundreds or thousands of workers.
 
-We would like to develop a prototype plugin for IntelliJ IDEA that allows programmers to watch an AutoMan program as it runs, step into code for certain events, and even possibly intervene on running tasks (e.g., by manually supplying answers).  This project combines traditionally very different aspects of computer science: programming languages, human factors, and software engineering in a novel way, and we think it will be very exciting to work on.
+We would like to develop a prototype plugin for IntelliJ IDEA that allows programmers to watch an *AutoMan* program as it runs, step into code for certain events, and even possibly intervene on running tasks (e.g., by manually supplying answers).  This project combines traditionally very different aspects of computer science: programming languages, human factors, and software engineering in a novel way, and we think it will be very exciting to work on.
 
 For reference, we have an initial prototype, built as a web interface instead of an IDE plugin, [here](https://bitbucket.org/btamaskar/automan-debugger).
+
+### Technical Challenges
+
+*   We already have a basic information-reporting facility in *AutoMan*, that allows information to be exported (e.g., a debugging/visualization plugin for IntelliJ).  But that plugin probably needs refinement as we discover useful things to monitor/visualize.  This will require some hacking in Scala.
+*   We only know the basics of IntelliJ plugin development; an interested GSoC student will need to step up and do most of the legwork in researching and designing the IntelliJ plugin.
+*   We are very interested in adding predictive capabilities to the IntelliJ plugin.  This will require either a familiarity or interest in learning some statistics/machine learning.
+
+### Ideal Skills
+
+* Experience with the Scala programming language.
+* Experience developing IDE plugins is a major plus.
+* Experience using a debugger, like [GDB](http://www.gnu.org/software/gdb/) or the one present in IntelliJ IDEA.  Experience using a visual debugging tool like [GNU DDD](http://www.gnu.org/software/ddd/) a major plus.
+* An interest in creative information display.
 
 ## Support for a Java API
 
