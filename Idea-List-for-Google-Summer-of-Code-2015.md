@@ -1,5 +1,15 @@
-We are looking forward to working with students on the following
-exciting projects:
+# About PLASMA-UMass
+
+The [PLASMA Lab at the University of Massachusetts](http://plasma.cs.umass.edu/) is a research lab that explores ways to make programming languages [faster, safer, and easier to use](http://queue.acm.org/detail.cfm?id=2333133).  Our research appears in top CS publications such as [PLDI](http://conferences.inf.ed.ac.uk/pldi2014/), [OOPSLA](http://2014.splashcon.org/track/oopsla2014), [ASPLOS](http://asplos13.rice.edu/), [ICSE](http://2014.icse-conferences.org/), and [ASE](http://ase2014.org/) and has won numerous awards, most recently, [best paper at OOPSLA 2014 for our SurveyMan project](http://www.nsf.gov/news/news_summ.jsp?cntn_id=133191&org=NSF) and [best artifact at PLDI 2014 for our Doppio project](http://pldi14-aec.cs.brown.edu/).  AutoMan was also recently selected to appear in the *Research Highlights* section of *Communications of the ACM*.
+
+We are looking to recruit talented GSoC students to help us push the state-of-the-art in programming language design.  We plan to merge all code contributed by GSoC students into our open source projects for dissemination to the general public.  Whenever relevant, we gratefully acknowledge \[[1](http://dl.acm.org/citation.cfm?id=2660207),[2](http://dl.acm.org/citation.cfm?id=2594293)\] the work of our GSoC students in peer-reviewed scientific reports.
+
+-----
+
+#Ideas
+
+We've prepared the following list of projects that are of most interest to us.  Students may also propose their own variations on these proposals:
+
 * [AutoMan](http://www.automan-lang.org)[&#x25BC;](#automan): a language for programming with people
   * [AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA &#x25BC;](#automan-monitoring-and-debugging-plugin-for-intellij-idea)
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
