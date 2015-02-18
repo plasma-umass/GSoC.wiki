@@ -62,9 +62,22 @@ We have a large number of ideas, but only a few developers on the project to imp
 
 ## Improve a Python interpreter using Doppio
 
+DoppioJVM is a Java Virtual Machine implementation that uses Doppio. Now, we want to build a Python implementation that uses Doppio!
+
+We have the beginnings of a Python interpreter written in JavaScript, but it does not use all of Doppio's resources and is limited to trivial programs. This project would involve changing the interpreter to use Doppio's threads.
+
+If the student finishes migrating the interpreter to use Doppio's threads, then he/she will work on general accuracy improvements to improve the interpreter's compatibility with Python programs.
+
+Throughout this process, the student will work directly with the main architect of Doppio, who will make any changes needed to support Python to core Doppio functionality.
+
 ### Technical Challenges
 
+You will need to become very familiar with the basic design of a language interpreter, and will need to investigate how [Python bytecode](http://security.coverity.com/blog/2014/Nov/understanding-python-bytecode.html) works. Note that [the bytecode is different from Python itself](http://akaptur.com/blog/2013/11/15/introduction-to-the-python-interpreter/)! Internally, Python compiles Python code into bytecode, and then it runs the bytecode.
+
 ### Ideal Skills
+
+* Familiarity with Python
+* Familiarity with basic bytecode-based language interpreter design
 
 ## Generalize Doppio network socket support
 
@@ -77,6 +90,8 @@ This work would take the existing socket support, and:
 * Move it into a separate library.
 * Implement a relevant portion of the [Node Socket API](http://nodejs.org/api/net.html#net_class_net_socket) using WebSockets.
 * Change DoppioJVM's networking implementation to use this library.
+
+Once these changes are done, we can experiment with running various Node packages in the browser using the new socket support and other Doppio functionality! :)
 
 If the student accomplishes the above quickly, we can also examine the possibility of implementing TCP over the new WebRTC standard to allow web browsers to talk directly to one another.
 
