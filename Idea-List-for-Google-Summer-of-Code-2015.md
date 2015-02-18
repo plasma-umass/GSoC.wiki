@@ -40,7 +40,7 @@ We have a large number of ideas, but only a few developers on the project to imp
 
 ## Move socket support into separate library.
 
-Over the last summer, we had an excellent Google Summer of Code student implement Java's TCP socket API in Doppio using WebSockets. As a result, Doppio can communicate over the network to other programs.
+During the summer of 2013, we had an excellent Google Summer of Code student implement Java's TCP socket API in Doppio using WebSockets. As a result, Doppio can communicate over the network to other programs.
 
 However, this work is tightly coupled with Doppio itself. As a result, it cannot be reused for other language implementations or from within JavaScript easily.
 
