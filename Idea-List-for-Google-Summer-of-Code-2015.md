@@ -1,6 +1,7 @@
 We are looking forward to working with students on the following
 exciting projects:
 * [AutoMan](http://www.automan-lang.org)[&#x25BC;](#automan): a language for programming with people
+  * [Write a debugger plugin for IntelliJ IDEA &#x25BC;](#automan-intellij-plugin)
   * [Support for a Java API &#x25BC;](#support-for-a-java-api)
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
@@ -204,6 +205,14 @@ Hybrid human-computer programs are a new and exciting area of research,
 and we have lots of ideas for making the system easier to use, more
 accessible to non-Scala programmers, and more adaptable to the kind of
 workload desired by system builders.
+
+## Build an AutoMan Monitoring and Debugging Plugin for IntelliJ IDEA
+
+*AutoMan* allows programmers to write sophisticated human-computer programs that look very much like ordinary Scala programs.  Nonetheless, humans behave very differently than computers, and sometimes defy a programmer's expectations.  When a human-computer program is in the early stages of its development, it is often helpful to be able to monitor and debug that program as it executes so that further refinements can be made.  While AutoMan produces copious status messages on STDERR, these messages are hard to understand, especially for programs that manage hundreds or thousands of workers.
+
+We would like to develop a prototype plugin for IntelliJ IDEA that allows programmers to watch an AutoMan program as it runs, step into code for certain events, and even possibly intervene on running tasks (e.g., by manually supplying answers).  This project combines traditionally very different aspects of computer science: programming languages, human factors, and software engineering in a novel way, and we think it will be very exciting to work on.
+
+For reference, we have an initial prototype, built as a web interface instead of an IDE plugin, [here](https://bitbucket.org/btamaskar/automan-debugger).
 
 ## Support for a Java API
 
