@@ -24,4 +24,4 @@ Please use the following application template when applying to our Google Summer
 2. Provide a high-level description of your project proposal.  Do you plan to use any particular libraries, languages, etc?  Briefly describe your proposed project’s architecture.
 3. Give a timeline or schedule that explains how you plan to complete your proposed project.  Be as specific as possible, and include goals along the way.  For example, “Week 3: I plan to have the persistence layer completed, using Hibernate and the schema I completed last week”.  Be sure to specify at least one midterm objective.
 4. How will you ensure that your contribution will be understandable and maintainable after GSoC ends?
-5. Will you have any other time commitments, such as school, work, another job, planned vacation, etc. between May 19, 2014 and August 22, 2014?
+5. Will you have any other time commitments, such as school, work, another job, planned vacation, etc. between May 25, 2015 and August 24, 2015?
