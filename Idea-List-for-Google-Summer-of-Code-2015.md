@@ -182,10 +182,11 @@ The SurveyMan runtime system runs on the JVM, which may make it difficult to com
 
 # AutoMan
 
-*AutoMan* is a library that allows programmers to transparently combine
+*AutoMan* is an embedded domain-specific language for Java/Scala that allows
+programmers to transparently combine
 human expertise with traditional computer programs. This hybrid
-computing platform provides a way to solve many of the hard AI problems,
-such as vision, motion planning, and natural language understanding
+computing platform provides a way to solve many hard AI problems,
+such as vision, motion planning, and natural language understanding using humans,
 right now. *AutoMan* integrates human-based computation into a standard
 programming language as ordinary function calls, which can be intermixed
 freely with traditional functions. *AutoMan* abstracts away many of the
