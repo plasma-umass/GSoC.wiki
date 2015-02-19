@@ -15,7 +15,7 @@ We've prepared the following list of projects that are of most interest to us.  
   * [Support for a Web API &#x25BC;](#support-for-a-web-api)
   * [Support for Additional Crowd-Labor Backends &#x25BC;](#support-for-additional-crowd-labor-backends)
 * [Doppio/DoppioJVM](http://doppiojvm.org) ([GitHub Link](https://github.com/int3/doppio))[&#x25BC;](#doppio-doppiojvm): brings conventional programming languages (e.g. Java) to the browser
-  * [Improve a Python interpreter using Doppio &#x25BC;](#improve-a-python-interpreter-using-doppio)
+  * [Improve a Python Interpreter with Doppio &#x25BC;](#improve-a-python-interpreter-with-doppio)
   * [Generalize Doppio network socket support &#x25BC;](#generalize-doppio-network-socket-support)
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
   * [R Interface &#x25BC;](#r-interface)
@@ -60,11 +60,11 @@ These skills apply to all of the ideas below.
 
 We have a large number of ideas, but only a few developers on the project to implement them. Below, we list the most significant ideas that are currently on our wishlist. Outside of this list, there are a million different directions in which you can take your project; Doppio opens the door to many possibilities!
 
-## Improve a Python interpreter using Doppio
+## Improve a Python Interpreter with Doppio
 
-DoppioJVM is a Java Virtual Machine implementation that uses Doppio. Now, we want to build a Python implementation that uses Doppio!
+DoppioJVM is a Java Virtual Machine implementation that uses Doppio. Now, we are working on a Python implementation that uses Doppio!
 
-We have the beginnings of a Python interpreter written in JavaScript, but it does not use all of Doppio's resources and is limited to trivial programs. This project would involve changing the interpreter to use Doppio's threads.
+We have the beginnings of a Python interpreter called [Ninia](https://github.com/plasma-umass/Ninia) written in TypeScript, but it does not use all of Doppio's resources and is limited to trivial programs. This project would involve changing the interpreter to use Doppio's threads.
 
 If the student finishes migrating the interpreter to use Doppio's threads, then he/she will work on general accuracy improvements to improve the interpreter's compatibility with Python programs.
 
