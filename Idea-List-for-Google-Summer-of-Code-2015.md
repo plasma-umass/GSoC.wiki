@@ -21,7 +21,7 @@ We've prepared the following list of projects that are of most interest to us.  
   * [Generalize Doppio network socket support &#x25BC;](#generalize-doppio-network-socket-support)
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
   * [R Interface &#x25BC;](#r-interface)
-* [Coz](http://github.com/plasma-umass/coz): a *causal profiler* that identifies code where optimizations will actually improve program perforamnce.
+* [Coz](http://github.com/plasma-umass/coz): a *causal profiler* that identifies code where optimizations will actually improve program performance.
   * [Support for JIT-compiled code &#x25BC;](#support-for-jit-compiled-code)
   * [Support for multi-process applications &#x25BC;](#support-for-multi-process-applications)
   * [Cross-platform causal profiling &#x25BC;](#cross-platform-causal-profiling)
