@@ -297,6 +297,12 @@ We would like to extend coz to support JIT environments by locating and processi
 * coz already uses DWARF debug information to map executable code to source locations, but JIT runtimes use a variety of formats. Selecting which format(s) to support and implementing that support will require learning at least one new API for runtime source information.
 * Because coz currently collects source information only at startup, the data structure used to map executable code to source locations is read-only. Support for JIT-compiled code will require refinement or replacement of this data structure to support concurrent accesses, some of which may be insertions of source information for JITted code.
 
+### Ideal Skills
+* Experience with a JIT-based language such as JavaScript
+* Experience using a debugger
+* C/C++ skills
+* Familiarity with binary formats such as DWARF or ELF (less important)
+
 ## Support for multi-process applications
 Coz operates within a single process, profiling each of the application's threads. Coz's profiler thread runs one performance experiment at a time, during which all threads emulate the effect of optimizing a specific line of code. For coz to support multi-process applications, the profiler will need to run in all of the applications' processes and coordinate performance experiments across these processes.
 
@@ -305,12 +311,20 @@ Coz operates within a single process, profiling each of the application's thread
 * Cross-process communication through pipes, signals, or shared memory will need to be wrapped and handled in much the same way that coz currently handles `pthread` synchronization operations.
 * Processes will need to direct profile output through a single process, with the ability to migrate this responsibility to a new process if the original process exits during application execution.
 
+### Ideal Skills
+* Experience writing POSIX multi-process applications
+* Experience with C++
+
 ## Cross-platform causal profiling
 Coz relies on the Linux `perf_event` API to collect and respond to samples. Unlike conventional sampling-based profilers, a causal profiler must collect *and respond* to samples during the profiling run. Extending coz's sampling API (a thin wrapper on the `perf_event` API) to OSX or Windows sampling APIs would enable coz to support a much larger number of applications. A side benefit of this work will be a cross-platform API for program sampling, which could be useful for other projects.
 
 ### Technical Challenges
 * Finding and using sampling-based profiler APIs will require learning new OS APIs, which are often complex and/or poorly-documented.
 * Coz's sampling API is tailored to Linux's `perf_event` API. Adding support for Windows or OSX APIs will likely require changes to the sampling API and coz itself.
+
+### Ideal Skills
+* Experience with sampling profilers or sampling APIs such as `perf_event`, PAPI, or others
+* Experience with C++
 
 ## Live profile view
 Coz produces a log of performance experiments during a profiling run.
@@ -321,3 +335,8 @@ We would like to add a live profile view to coz, so developers can see the profi
 * A live, interactive profile view will require familiarity with JavaScript based data visualization.
 * Enabling users to guide the profiler toward specific source locations will require some changes to coz itself, which is implemented in C++.
 * This work will require designing an interface to display a large number of causal profile graphs in an informative and uncluttered layout. This will likely require some understanding of what a causal profile presents, and how developers will use this information.
+
+### Ideal Skills
+* Experience with JavaScript
+* Experience with web-based data visualization (d3, svg, etc.)
+* Experience with web-based user interface design
