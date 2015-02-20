@@ -283,6 +283,8 @@ Unlike conventional profilers, coz can determine when optimizing code will not i
 Coz carries out a series of performance experiments, which test the effect of speeding up a particular source line.
 We are interested in extending coz to support more languages (like JavaScript and Scala) and more platforms; adding support for multi-process applications (like Chrome/Chromium); and improving the usability of causal profiles.
 
+**Note:*** These projects will *not* require a detailed understanding of how causal profiling works, but you should be willing to learn to use coz and understand its output.
+
 # Ideas
 
 Identifying performance-critical code is a challenge across many software domains, but coz is currently limited to Linux applications with debug information available at program startup. We would like to extend coz's reach to support a wider variety of languages and platforms, and to improve the overall usability of the tool.
