@@ -206,7 +206,7 @@ For reference, we have an initial prototype, built as a web interface instead of
 * Experience using a debugger, like [GDB](http://www.gnu.org/software/gdb/) or the one present in IntelliJ IDEA.  Experience using a visual debugging tool like [GNU DDD](http://www.gnu.org/software/ddd/) a major plus.
 * An interest in creative information display.
 
-### Startup Task
+### Startup Tasks
 
 If you can complete *all* of the following tasks, then you're probably capable of working on the AutoMan debugger plugin:
 
@@ -243,7 +243,7 @@ If you can complete *all* of the following tasks, then you're probably capable o
 * Experience with REST APIs.
 * Experience with Mechanical Turk.
 
-### Startup Task
+### Startup Tasks
 
 If you can complete *all* of the following tasks, then you're probably capable of working on the AutoMan Web API:
 
@@ -288,11 +288,11 @@ If you can complete *all* of the following tasks, then you're probably capable o
     concisely specify these details will be important from a usability
     standpoint.
 
-### Startup Task
+### Startup Tasks
 
 	If you can complete *all* of the following tasks, then you're probably capable of working on additional backends for AutoMan.  Note that this project will be more challenging than the other AutoMan-related projects.
 
-	* Do the AutoMan Web API Startup Task (see above).
+	* Do the AutoMan Web API Startup Tasks (see above).
 	* Create a simple `Polygon` Scala trait with an abstract `area` method in Scala and implement concrete classes for `Rectangle`, `Triangle`, and `Rhombus`.  Implement two version of a `Square` class; one that inherits from `Rectangle` and one that inherits from `Rhombus`.  You will have to decide for yourself how your class constructors should work.
 	* Modify your Scala REST program so that a requester can pass values to the constructors of the classes above and get the area in return.
 
