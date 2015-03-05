@@ -87,6 +87,11 @@ You will need to become very familiar with the basic design of a language interp
 * Familiarity with Python
 * Familiarity with basic bytecode-based language interpreter design
 
+
+### Starter Task
+
+If you are interested in this project, please complete the [Ninia Starter Task](https://github.com/plasma-umass/Ninia/wiki/Google-Summer-of-Code-2015-Starter-Task), which will get you acquainted with the Python interpreter.
+
 ## Generalize Doppio network socket support
 
 During the summer of 2013, we had an excellent Google Summer of Code student implement Java's TCP socket API for DoppioJVM using WebSockets. As a result, DoppioJVM can communicate over the network to other programs.
@@ -114,6 +119,10 @@ You will also need to become familiar with how DoppioJVM's native methods work i
 * Familiarity with TCP sockets.
 * Familiarity with WebSockets, and how they differ from vanilla TCP connections.
 * Experience using Node, especially the Socket API.
+
+### Starter Task
+
+If you are interested in this idea, please check out the [Doppio Starter Task](https://github.com/plasma-umass/doppio/wiki/Google-Summer-of-Code-2015-Starter-Task), which will get you acquainted with the Doppio codebase.
 
 -----
 
