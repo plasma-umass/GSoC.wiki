@@ -206,6 +206,15 @@ For reference, we have an initial prototype, built as a web interface instead of
 * Experience using a debugger, like [GDB](http://www.gnu.org/software/gdb/) or the one present in IntelliJ IDEA.  Experience using a visual debugging tool like [GNU DDD](http://www.gnu.org/software/ddd/) a major plus.
 * An interest in creative information display.
 
+### Startup Task
+
+If you can complete *all* of the following tasks, then you're probably capable of working on the AutoMan debugger plugin:
+
+* Clone a GitHub repository, create a branch, commit changes, and send pull requests.
+* Create a very simple web server in Scala that returns "Hello World", using something like the [spray-http](http://spray.io/) DSL.
+* Follow the IntelliJ IDEA Plugin Development [Getting Started Guide](https://confluence.jetbrains.com/display/IDEADEV/Getting+Started+with+Plugin+Development).
+* Modify your plugin so that when you click on your custom IntelliJ button, the plugin communicates with your custom webserver and displays the result ("Hello World") in a text box.
+
 ## Support for a Web API
 
 *AutoMan* currently requires programmers to write their applications
