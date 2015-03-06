@@ -165,6 +165,9 @@ A visual front end to SurveyMan would greatly impact adoption among non-programm
 * Experience with Javascript and CSS. Interested in working with technologies like [ReactJS](http://facebook.github.io/react/).
 * Basic understanding of how to build a dynamic web page.
 
+### Starter Task
+If you are interested in this idea, please check out the [SurveyMan Starter Task](https://github.com/SurveyMan/SurveyMan/wiki/Google-Summer-of-Code-2015-Starter-Task), which will get you acquainted with the SurveyMan language and runtime system.
+
 -----
 
 # AutoMan
