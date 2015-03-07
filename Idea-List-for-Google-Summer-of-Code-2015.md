@@ -262,8 +262,8 @@ If you can complete *all* of the following tasks, then you're probably capable o
 * Clone a GitHub repository, create a branch, commit changes, and send pull requests.
 * Write a simple Scala program that contacts one of the REST services listed [here](http://www.jsontest.com/) and prints the result to the console.
 * Create a very simple web server in Scala that returns "Hello World", using something like the [spray-http](http://spray.io/) DSL.
-* Follow the IntelliJ IDEA Plugin Development [Getting Started Guide](https://confluence.jetbrains.com/display/IDEADEV/Getting+Started+with+Plugin+Development).
 * Modify your webserver so that it calls your Scala REST program and echoes the result instead of "Hello World".
+* Run one of the sample AutoMan programs against the MTurk sandbox environment, e.g., "simple_program".
 
 ## Support for Additional Crowd-Labor Backends
 
