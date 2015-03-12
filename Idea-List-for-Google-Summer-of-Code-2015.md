@@ -341,8 +341,7 @@ We are interested in extending coz to support more languages (like JavaScript an
 
 **Note:** These projects will *not* require a detailed understanding of how causal profiling works, but you should be willing to learn to use coz and understand its output.
 
-# Starter Task
-All coz-related projects will require you to use coz to profile parallel applications. To get started, please complete the [Coz Starter Task](https://github.com/plasma-umass/coz/wiki/Coz-Starter-Task-1-(GSoC-2015)).
+To learn more about what coz does and how it works, see our [technical report](https://web.cs.umass.edu/publication/details.php?id=2372).
 
 # Ideas
 
@@ -364,6 +363,9 @@ We would like to extend coz to support JIT environments by locating and processi
 * C/C++ skills
 * Familiarity with binary formats such as DWARF or ELF (less important)
 
+### Starter Task
+Please complete [coz starter task #1](https://github.com/plasma-umass/coz/wiki/Coz-Starter-Task-1-(GSoC-2015)) to get some familiarity with coz and causal profiles.
+
 ## Support for multi-process applications
 Coz operates within a single process, profiling each of the application's threads. Coz's profiler thread runs one performance experiment at a time, during which all threads emulate the effect of optimizing a specific line of code. For coz to support multi-process applications, the profiler will need to run in all of the applications' processes and coordinate performance experiments across these processes.
 
@@ -376,6 +378,9 @@ Coz operates within a single process, profiling each of the application's thread
 * Experience writing POSIX multi-process applications
 * Experience with C++
 
+### Starter Task
+Please complete [coz starter task #1](https://github.com/plasma-umass/coz/wiki/Coz-Starter-Task-1-(GSoC-2015)) to get some familiarity with coz and causal profiles.
+
 ## Cross-platform causal profiling
 Coz relies on the Linux `perf_event` API to collect and respond to samples. Unlike conventional sampling-based profilers, a causal profiler must collect *and respond* to samples during the profiling run. Extending coz's sampling API (a thin wrapper on the `perf_event` API) to OSX or Windows sampling APIs would enable coz to support a much larger number of applications. A side benefit of this work will be a cross-platform API for program sampling, which could be useful for other projects.
 
@@ -386,6 +391,9 @@ Coz relies on the Linux `perf_event` API to collect and respond to samples. Unli
 ### Ideal Skills
 * Experience with sampling profilers or sampling APIs such as `perf_event`, PAPI, or others
 * Experience with C++
+
+### Starter Task
+Please complete [coz starter task #1](https://github.com/plasma-umass/coz/wiki/Coz-Starter-Task-1-(GSoC-2015)) to get some familiarity with coz and causal profiles.
 
 ## Live profile view
 Coz produces a log of performance experiments during a profiling run.
@@ -401,3 +409,6 @@ We would like to add a live profile view to coz, so developers can see the profi
 * Experience with JavaScript
 * Experience with web-based data visualization (d3, svg, etc.)
 * Experience with web-based user interface design
+
+### Starter Task
+Please complete [coz starter task #1](https://github.com/plasma-umass/coz/wiki/Coz-Starter-Task-1-(GSoC-2015)) to get some familiarity with coz and causal profiles.
