@@ -341,6 +341,9 @@ We are interested in extending coz to support more languages (like JavaScript an
 
 **Note:** These projects will *not* require a detailed understanding of how causal profiling works, but you should be willing to learn to use coz and understand its output.
 
+# Starter Task
+All coz-related projects will require you to use coz to profile parallel applications. To get started, please complete the [Coz Starter Task](https://github.com/plasma-umass/coz/wiki/Coz-Starter-Task-1-(GSoC-2015)).
+
 # Ideas
 
 Identifying performance-critical code is a challenge across many software domains, but coz is currently limited to Linux applications with debug information available at program startup. We would like to extend coz's reach to support a wider variety of languages and platforms, and to improve the overall usability of the tool.
