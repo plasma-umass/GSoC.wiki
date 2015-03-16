@@ -149,6 +149,9 @@ R is the lingua franca of programming languages for statistical analyses in the 
 * Experience writing R libraries is a plus, but not required
 * An interest in designing easy-to-use programming abstractions
 
+### Starter Task
+If you are interested in this idea, please check out the [SurveyMan Starter Task](https://github.com/SurveyMan/SurveyMan/wiki/Google-Summer-of-Code-2015-Starter-Task), which will get you acquainted with the SurveyMan language and runtime system.
+
 ## Blocks Language Front End
 
 SurveyMan's type system allows for a surprising level of complexity when designing surveys. This complexity can be overwhelming to users when they construct surveys as csvs. The control flow of the survey may be especially confusing to non-programmers.
