@@ -117,3 +117,10 @@ If you are interested in this idea, please check out the [SurveyMan Starter Task
 
 # Rehersal
 
+Rehearsal is a system used to verify that Puppet programs are deterministic and idempotent. Puppet is a language used for system verification. The programmer specifies a set of resources (files, packages, services, etc.) to apply to a system and a set of dependencies between resources. Puppet may apply the resources in any order that respects the dependencies. When a necessary dependency is left out, it often leads to non-deterministic output. 
+
+Rehearsal models Puppet programs (aka manifests) as operations over a file system using a language we call FS. FS programs are converted to SMT formulas and we use the Z3 theorem prover in order to verify determinism and idempotence.
+
+##Ideas
+
+###Techini
