@@ -18,7 +18,6 @@ We've prepared the following list of projects that are of most interest to us.  
   * [An init system &#x25BC;](#browsix-init)
   * [DBus &#x25BC;](#browsix-dbus)
   * [Microkernelize &#x25BC;](#browsix-microkernel)
-* [Rehersal](http://conf.researchr.org/event/pldi-2016/pldi-2016-papers-rehearsal-a-configuration-verification-tool-for-puppet)[&#x25BC;](#surveyman): a configuration verification tool for puppet
 * [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
   * [R Interface &#x25BC;](#r-interface)
   * [Blocks Language Front End &#x25BC;] (#blocks-language-front-end)
@@ -113,10 +112,3 @@ A visual front end to SurveyMan would greatly impact adoption among non-programm
 ### Starter Task
 If you are interested in this idea, please check out the [SurveyMan Starter Task](https://github.com/SurveyMan/SurveyMan/wiki/Google-Summer-of-Code-2015-Starter-Task), which will get you acquainted with the SurveyMan language and runtime system.
 
------
-
-# Rehersal
-
-Rehearsal is a system used to verify that Puppet programs are deterministic and idempotent. Puppet is a language used for system verification. The programmer specifies a set of resources (files, packages, services, etc.) to apply to a system and a set of dependencies between resources. Puppet may apply the resources in any order that respects the dependencies. When a necessary dependency is left out, it often leads to non-deterministic output. 
-
-Rehearsal models Puppet programs (aka manifests) as operations over a file system using a language we call FS. FS programs are converted to SMT formulas and we use the Z3 theorem prover in order to verify determinism and idempotence.
