@@ -8,6 +8,7 @@ We are looking to recruit talented GSoC students to help us push the state-of-th
 
 ## Past GSoC successes
 
+![Automan](automan_debugger.png)
 -----
 
 #Ideas
