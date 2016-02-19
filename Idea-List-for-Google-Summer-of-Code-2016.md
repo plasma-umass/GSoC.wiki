@@ -6,38 +6,7 @@ Our work appears in top CS publications such as <a href="http://journals.inf.ed.
 
 We are looking to recruit talented GSoC students to help us push the state-of-the-art in programming language design and implementation.  We plan to merge all code contributed by GSoC students into our open source projects for dissemination to the general public.  Whenever relevant, we gratefully acknowledge \[<a href="http://dl.acm.org/citation.cfm?id=2660207" target="_blank">1</a>,<a href="http://dl.acm.org/citation.cfm?id=2594293" target="_blank">2</a>\] the work of our GSoC students in peer-reviewed scientific reports.
 
-## Past GSoC successes
-
-### [Automan Intelligent Debugger](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/b_j/5757334940811264)
-
-AutoMan allows programmers to write sophisticated human-computer
-programs that look very much like ordinary Scala programs.  [This
-project from
-2015](http://www.bartoszjanota.com/AID-visual-revolution/) is a plugin
-for IntelliJ IDEA that allows programmers to watch an AutoMan program
-as it runs, step into code for certain events, and even possibly
-intervene on running tasks (e.g., by manually supplying answers).
-
-![Automan](automan_debugger.png)
-
-### [SurveyMan Blocks](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/prakhar1989/5741031244955648)
-
-[Prakhar](http://prakhar.me/)'s [project](http://prakhar.me/projects/#react-surveyman) last year [implemented](https://github.com/prakhar1989/react-surveyman) [a drag-and-drop frontend](http://prakhar.me/react-surveyman/)
-project where users could create, randomize and debug surveys.
-
-![SurveyMan](https://raw.githubusercontent.com/plasma-umass/GSoC/master/Screen.Shot.2015-08-16.at.11.01.36.AM.png)
-
-### [Ninia](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/mdrbhatti/5741031244955648)
-
-Doppio emulates threads, a file system, network sockets and an
-unmanaged heap on top of
-JavaScript. [Ninia](https://github.com/plasma-umass/Ninia) is a python
-interpreter on the web, and was limited to trivial Python
-programs. Muhammad Bhatti's GSoC project last year greatly expanded
-Ninia's feature set, including support for Python's Thread object and
-generators!
-
-
+[See below](#past-gsoc-successes) for additional ideas from successful past GSoC projects.
 -----
 
 #Ideas
@@ -240,3 +209,39 @@ Note: Students *do not* need to have a background in statistics to understand th
 If your interest is in the backend:
 
 If your interest is in the frontend:
+
+
+----
+
+## Past GSoC successes
+
+### [Automan Intelligent Debugger](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/b_j/5757334940811264)
+
+AutoMan allows programmers to write sophisticated human-computer
+programs that look very much like ordinary Scala programs.  [This
+project from
+2015](http://www.bartoszjanota.com/AID-visual-revolution/) is a plugin
+for IntelliJ IDEA that allows programmers to watch an AutoMan program
+as it runs, step into code for certain events, and even possibly
+intervene on running tasks (e.g., by manually supplying answers).
+
+![Automan](automan_debugger.png)
+
+### [SurveyMan Blocks](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/prakhar1989/5741031244955648)
+
+[Prakhar](http://prakhar.me/)'s [project](http://prakhar.me/projects/#react-surveyman) last year [implemented](https://github.com/prakhar1989/react-surveyman) [a drag-and-drop frontend](http://prakhar.me/react-surveyman/)
+project where users could create, randomize and debug surveys.
+
+![SurveyMan](https://raw.githubusercontent.com/plasma-umass/GSoC/master/Screen.Shot.2015-08-16.at.11.01.36.AM.png)
+
+### [Ninia](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/mdrbhatti/5741031244955648)
+
+Doppio emulates threads, a file system, network sockets and an
+unmanaged heap on top of
+JavaScript. [Ninia](https://github.com/plasma-umass/Ninia) is a python
+interpreter on the web, and was limited to trivial Python
+programs. Muhammad Bhatti's GSoC project last year greatly expanded
+Ninia's feature set, including support for Python's Thread object and
+generators!
+
+
