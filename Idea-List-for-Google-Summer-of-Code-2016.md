@@ -59,7 +59,7 @@ Please use our [[Application Template]] for your project proposal.
 [googadvice]: https://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents
 
 -----
-
+# Browsix
 
 Browsix is a Unix-like operating system for the browser.  Browsix
 layers a Unix-like process model on top of existing browser APIs and
@@ -92,7 +92,7 @@ These skills apply to all of the ideas below.
   the deep dark of most complex systems (we'll be there for emotional
   support).
 
-# Ideas
+## Ideas
 
 We have a large number of ideas, but only a few developers on the
 project to implement them. Below, we list the most significant ideas
@@ -100,7 +100,7 @@ that are currently on our wishlist. Outside of this list, there are a
 million different directions in which you can take your project;
 Like Doppio before it Browsix opens the door to many possibilities!
 
-## Implement an init system and IPC for Browsix
+### Implement an init system and IPC for Browsix
 
 When multiple long-lived processes are involved in an application,
 developers need a way to manage process lifetimes, process
@@ -131,7 +131,7 @@ notifications](https://developer.gnome.org/notification-spec/) API to
 display notifications in the main browser context.
 
 
-### Technical Challenges
+#### Technical Challenges
 
 You will need to become very familiar with both the systemd [Unit
 file](https://www.freedesktop.org/software/systemd/man/systemd.unit.html)
@@ -141,12 +141,12 @@ and developing these init and IPC systems, functionality may have to
 be added or extended in the Browsix kernel.
 
 
-### Ideal Skills
+#### Ideal Skills
 
 - Familiarity with
   [RPC](https://en.wikipedia.org/wiki/Remote_procedure_call) systems.
 
-### Starter Task
+#### Starter Task
 
 If you are interested in this project, please complete the [Browsix
 Starter
@@ -154,7 +154,7 @@ Task](https://github.com/plasma-umass/browsix/wiki/Google-Summer-of-Code-2016-St
 which will get you acquainted with the Browsix environment.
 
 
-## Microkernelize Browsix
+### Microkernelize Browsix
 
 Browsix's current design includes all shared functionality, such as
 the filesystem and sockets, in a monolitic kernel that runs in the
@@ -173,7 +173,7 @@ moonshot, and will require careful benchmarking, experimentation, and
 documentation.
 
 
-### Technical Challenges
+#### Technical Challenges
 
 This task will require you to develop a deep understanding of how
 operating systems and Browsix are structured.  It also will require
@@ -181,12 +181,12 @@ you to dilligently benchmark and document design choices, as the goal
 is to improve overall performance rather than academic purity.
 
 
-### Ideal Skills
+#### Ideal Skills
 
 - Familiarity with operating-system internals.
 
 
-### Starter Task
+#### Starter Task
 
 If you are interested in this project, please complete the [Browsix
 Starter
