@@ -221,17 +221,22 @@ Survey responses can be thought of as a collection of possibly-exchangable (but 
 
 This project may be split into two major components, which may be taken on by two students, or by one very ambitious, highly capable student :smile:  :
 
-1. *Backend data management* The data-processing side involves massaging data into representations that are easily query-able. These representations should be compact, so as to not put too much of a load on the browser, but they should also be shallow, so users get quick responses. Students will need to think about the complexity of queries and the size of the data they expect to see. Students should assume that database calls are costly and instead should try to do as much data manipulation in the browser as possible. 
+1. **Backend data management** The data-processing side involves massaging data into representations that are easily query-able. These representations should be compact, so as to not put too much of a load on the browser, but they should also be shallow, so users get quick responses. Students will need to think about the complexity of queries and the size of the data they expect to see. Students should assume that database calls are costly and instead should try to do as much data manipulation in the browser as possible. 
 
-2. *Front-end visualization* We would like a visualization to support a set of interactive queries that change the set of currently in-focus data. 
+2. **Front-end visualization** We would like a visualization to support a set of interactive queries that change the set of currently in-focus data. 
 
 Should we have two students working on this project, at the end of the summer, we will merge these two sections. However, each student will be evaluated separately. Each student will get a mock of what the other student is working on, for testing purposes. 
 
-#### Technical Challenges
+#### Technical Challenges 
 
 #### Ideal Skills
 * Some data analysis experience
 * Familiarity with D3 
+* Strong background in algorithms
 
+Note: Students *do not* need to have a background in statistics to understand this project.
 
 #### Starter Task
+If your interest is in the backend:
+
+If your interest is in the frontend:
