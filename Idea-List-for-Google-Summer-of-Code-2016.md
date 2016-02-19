@@ -48,8 +48,8 @@ We've prepared the following list of projects that are of most interest to us.  
   * [init and IPC services &#x25BC;](#implement-an-init-system-and-ipc-for-browsix)
   * [Refactor into microkernel &#x25BC;](#microkernelize-browsix)
 * [SurveyMan](https://github.com/SurveyMan) [&#x25BC;](#surveyman): A language and runtime system for designing, debugging, and deploying Internet-scale surveys.
-  * [Spreadsheet Plugin &#x25BC;](#surveyman-spreadsheet-plugin)
-  * [Response Visualization &#x25BC;](#surveyman-response-visualization)
+  * [Spreadsheet Plugin &#x25BC;](#spreadsheet-plugin)
+  * [Response Visualization &#x25BC;](#response-visualization)
 
 Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
 
@@ -194,3 +194,35 @@ Task](https://github.com/plasma-umass/browsix/wiki/Google-Summer-of-Code-2016-St
 which will get you acquainted with the Browsix environment.  As this
 is an advanced project, please choose a utility that requires you to
 implement additional kernel functionality.
+
+-----
+#  SurveyMan
+SurveyMan is a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale. We provide support for deploying web surveys on crowdsourcing platforms (such as Mechanical Turk) and locally hosted servers.
+
+Our target users are social scientists and market researchers. These populations have varying expected technical skill and preferred tools. SurveyMan reduces the burden of writing and deploying surveys for these users.
+
+## Ideas
+
+### Spreadsheet Plugin
+Implement a spreadsheet plugin that lints and statically checks compliance with the SurveyMan language specification. The implementation may also include a visualization of the survey structure as a graph. 
+
+#### Technical Challenges
+The student should decide which platform the plugin should target: e.g. MS Excel, Google Sheets, etc. Regardless of the platform, the code must be open source. We have had past success with a student implementing a Google doc plugin (GSOC 2013), so we strongly encourage students to use this API. Students will need to familiarize themselves with this platform and have internet access for development. 
+
+#### Ideal Skills
+* Strength in Javascript (for Google docs implementation)
+* Interest in User Experience and Human Factors
+
+#### Starter Task
+Select the platform and write a plugin that causes a dialog box to appear with "Hello World!" when the user clicks on the first cell (e.g. A1).
+
+### Response Visualization
+
+#### Technical Challenges
+
+#### Ideal Skills
+* Some data analysis experience
+* Familiarity with D3 
+
+
+#### Starter Task
