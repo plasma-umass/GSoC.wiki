@@ -22,7 +22,7 @@ intervene on running tasks (e.g., by manually supplying answers).
 
 ### [SurveyMan Blocks](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/prakhar1989/5741031244955648)
 
-Prakhar's project last year implemented a drag-and-drop frontend
+[Prakhar](http://prakhar.me/)'s [project](http://prakhar.me/projects/#react-surveyman) last year [implemented](https://github.com/prakhar1989/react-surveyman) [a drag-and-drop frontend](http://prakhar.me/react-surveyman/)
 project where users could create, randomize and debug surveys.
 
 ![SurveyMan](https://raw.githubusercontent.com/plasma-umass/GSoC/master/Screen.Shot.2015-08-16.at.11.01.36.AM.png)
