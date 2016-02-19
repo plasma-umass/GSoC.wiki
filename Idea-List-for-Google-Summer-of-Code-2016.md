@@ -47,6 +47,9 @@ We've prepared the following list of projects that are of most interest to us.  
 * [Browsix](https://github.com/plasma-umass/browsix) [&#x25BC;](#doppio-doppiojvm): A Unix-like operating system for the browser
   * [init and IPC services &#x25BC;](#implement-an-init-system-and-ipc-for-browsix)
   * [Refactor into microkernel &#x25BC;](#microkernelize-browsix)
+* [SurveyMan](https://github.com/SurveyMan) [&#x25BC;](#surveyman): A language and runtime system for designing, debugging, and deploying Internet-scale surveys.
+  * [Spreadsheet Plugin &#x25BC;](#surveyman-spreadsheet-plugin)
+  * [Response Visualization &#x25BC;](#surveyman-response-visualization)
 
 Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
 
