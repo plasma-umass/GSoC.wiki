@@ -32,83 +32,137 @@ Please use our [[Application Template]] for your project proposal.
 
 -----
 
-# Browsix
 
-...
+Browsix is a Unix-like operating system for the browser.  Browsix
+layers a Unix-like process model on top of existing browser APIs and
+provides the services you expect to be available in a
+[shell](https://en.wikipedia.org/wiki/Unix_shell) or to a process
+running on a traditional operating system like Linux, BSD or OSX, like
+subprocess creation, a shared filesystem, pipes and sockets.
+
+Browsix builds on the work of
+[Doppio](https://github.com/plasma-umass/doppio), a project that has
+successfully participated in GSoC in the past.  Doppio enables
+individual programs, especially ones that run on the JVM, in the
+browser. Browsix is focused on groups of communicating processes, like
+you would find on your laptop or a server.  This lets us achieve two
+things: we can take advantage of the parallelism available on
+multi-core CPUs, and we can run a larger class of existing,
+well-debugged programs in the browser without source-code changes.
 
 ### Ideal Skills
 
 These skills apply to all of the ideas below.
 
-* Experience with JavaScript (We use [TypeScript](http://www.typescriptlang.org/), but it maps directly into JavaScript. You'll quickly learn to love it. :) )
-* Experience with Go
-* The ability to recover from terrible unexpected surprises lurking in the deep dark of most complex systems (we'll be there for emotional support).
+* Experience with JavaScript (We use
+  [TypeScript](http://www.typescriptlang.org/), but it maps directly
+  into JavaScript. You'll quickly learn to love it. :) )
+* Experience with Unix and the command line.
+* Familiarity with operating-system concepts like [system
+  calls](https://en.wikipedia.org/wiki/System_call).
+* The ability to recover from terrible unexpected surprises lurking in
+  the deep dark of most complex systems (we'll be there for emotional
+  support).
 
 # Ideas
 
-We have a large number of ideas, but only a few developers on the project to implement them. Below, we list the most significant ideas that are currently on our wishlist. Outside of this list, there are a million different directions in which you can take your project; Doppio opens the door to many possibilities!
+We have a large number of ideas, but only a few developers on the
+project to implement them. Below, we list the most significant ideas
+that are currently on our wishlist. Outside of this list, there are a
+million different directions in which you can take your project;
+Like Doppio before it Browsix opens the door to many possibilities!
 
-## Implement an init system for Browsix
+## Implement an init system and IPC for Browsix
+
+When multiple long-lived processes are involved in an application,
+developers need a way to manage process lifetimes, process
+dependencies, manage logging, and recover when things go wrong.  These
+services are provided by [`init`](https://en.wikipedia.org/wiki/Init)
+on Unix-like operating systems.  Modern Linux distributions have
+standardized on an init system called
+[systemd](https://www.freedesktop.org/wiki/Software/systemd/), which
+enables developers to specify dependency and other metadata in simple
+[config
+files](http://0pointer.de/blog/projects/systemd-for-admins-3.html)
+rather than as shell scripts.
+
+In this project you will implement an init system that is compatible
+with a subset of systemd's functionality in TypeScript.  This
+will involve reading systemd unit files, managing processes, and
+improving Browsix's support around networking.  systemd has a number
+of features around lazy startup -- it can wait until a connection to a
+socket is requested or a file is opened before starting a dependency.
+
+Systemd currently exposes its management functionality over
+[d-bus](https://dbus.freedesktop.org/). D-Bus is a simple, power IPC
+system used in heavily in desktop Linux and ChromeOS.  As part of this
+project you will implement the dbus-daemon in TypeScript, with two
+goals: interacting with systemd over D-Bus, and enabling Browsix
+processes to use the [desktop
+notifications](https://developer.gnome.org/notification-spec/) API to
+display notifications in the main browser context.
+
 
 ### Technical Challenges
+
+You will need to become very familiar with both the systemd [Unit
+file](https://www.freedesktop.org/software/systemd/man/systemd.unit.html)
+specification, as well as with the guarantees D-Bus provides to
+services and clients.  It is likely that in the course of designing
+and developing these init and IPC systems, functionality may have to
+be added or extended in the Browsix kernel.
+
 
 ### Ideal Skills
 
+- Familiarity with
+  [RPC](https://en.wikipedia.org/wiki/Remote_procedure_call) systems.
+
 ### Starter Task
 
-## Implement DBus for Browsix
+If you are interested in this project, please complete the [Browsix
+Starter
+Task](https://github.com/plasma-umass/browsix/wiki/Google-Summer-of-Code-2016-Starter-Task),
+which will get you acquainted with the Browsix environment.
+
+
+## Microkernelize Browsix
+
+Browsix's current design includes all shared functionality, such as
+the filesystem and sockets, in a monolitic kernel that runs in the
+main JavaScript context.  The main JS context can be heavily contended
+-- it is also used for browser tasks like layout and rendering. Some
+of the Browsix functionality needs to live in the main context, such
+as subprocess creation, but much does not.  By refactoring Browsix
+into a microkernel, it should be possible to improve performance while
+reducing interference on the main JavaScript event-loop.
+
+A complication is that current browser implementations may be missing
+[key
+optimizations](https://groups.google.com/a/chromium.org/forum/#!topic/storage-dev/7w-Y9wLx9v8)
+around worker-to-worker communication.  This idea is somewhat of a
+moonshot, and will require careful benchmarking, experimentation, and
+documentation.
+
 
 ### Technical Challenges
 
-### Ideal Skills
+This task will require you to develop a deep understanding of how
+operating systems and Browsix are structured.  It also will require
+you to dilligently benchmark and document design choices, as the goal
+is to improve overall performance rather than academic purity.
 
-### Starter Task
-
-
------
-
-# SurveyMan
-
-SurveyMan is a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale. We provide support for deploying web surveys on crowdsourcing platforms (such as Mechanical Turk) and locally hosted servers.
-
-Our target users are social scientists and market researchers. These populations have varying expected technical skill and preferred tools.  SurveyMan reduces the burden of writing and deploying surveys for these users.
-
-# Ideas
-
-## R Interface
-
-R is the lingua franca of programming languages for statistical analyses in the social sciences.  Right now, to use SurveyMan results in an R analysis, a user must run SurveyMan, feed the results into R as a CSV, and perform the analysis separately.  This process is particularly cumbersome when a user wants to monitor a survey's progress as it runs.  By allowing users to encode SurveyMan surveys *in the R programming language*, we can improve the integration, making SurveyMan more appealing to the large base of R programmers in the social sciences.
-
-### Technical Challenges
-
-* The SurveyMan runtime system runs on the Java Virtual Machine, and external code needs to be called using the <a href="http://docs.oracle.com/javase/7/docs/technotes/guides/jni/index.html" target="_blank">Java Native Interface</a>.  Likewise, R has its own runtime and <a href="http://cran.r-project.org/doc/manuals/R-exts.html" target="_blank">native interface</a>.  These two runtimes will need to be glued together using C, and then hooked into SurveyMan using Java.
-* We will need to design an API for R users.  We would like this interface to be more than just functional.  We want it to be easy to use.  We have a prototype interface in development for Python, which could be used as a model, but we are open to suggestions.
 
 ### Ideal Skills
 
-* C/C++, Java, and R programming experience
-* Experience writing R libraries is a plus, but not required
-* An interest in designing easy-to-use programming abstractions
+- Familiarity with operating-system internals.
+
 
 ### Starter Task
-If you are interested in this idea, please check out the [SurveyMan Starter Task](https://github.com/SurveyMan/SurveyMan/wiki/Google-Summer-of-Code-2015-Starter-Task), which will get you acquainted with the SurveyMan language and runtime system.
 
-## Blocks Language Front End
-
-SurveyMan's type system allows for a surprising level of complexity when designing surveys. This complexity can be overwhelming to users when they construct surveys as csvs. The control flow of the survey may be especially confusing to non-programmers.
-
-A visual front end to SurveyMan would greatly impact adoption among non-programmers. We envision a drag-and-drop web interface where users generate instances of the types in our language, and combine them to form surveys. The system will use visual cues, like shape and color, to indicate types and legal operations. Once completed, the surveys will be exported to json. See this [blog post](http://blogs.umass.edu/etosch/2014/03/19/creating-sophisticated-online-surveys-a-case-study/) on a graphical representation of a SurveyMan survey.
-
-### Technical Challenges
-* [surveyman.js](https://github.com/SurveyMan/surveyman.js) contains a Javascript representation of the survey. It expects to be fed a JSON representation, generated by the [SurveyMan](https://github.com/SurveyMan/SurveyMan) compiler. [surveyman.js](https://github.com/SurveyMan/surveyman.js) will need to be augmented to perform some of the static checks that [SurveyMan](https://github.com/SurveyMan/SurveyMan) performs. The blocks language will differ in that it checks for correctness incrementally. 
-* Small surveys can be displayed in their entirety. However, we will need to devise creative ways of displaying relevant information for larger surveys, without losing a sense of the overall structure.
-* A feature that is not present in [SurveyMan](https://github.com/SurveyMan/SurveyMan), but would be critically important for a visual front end is the ability to reuse pieces of data, like answer options. Consider a survey that contains all Yes/No questions. Dynamically adding block, question, or answer option templates as "types" would be very useful.
-
-### Ideal Skills
-* Some familiarity with functional languages and/or language design.
-* Experience with Javascript and CSS. Interested in working with technologies like [ReactJS](http://facebook.github.io/react/).
-* Basic understanding of how to build a dynamic web page.
-
-### Starter Task
-If you are interested in this idea, please check out the [SurveyMan Starter Task](https://github.com/SurveyMan/SurveyMan/wiki/Google-Summer-of-Code-2015-Starter-Task), which will get you acquainted with the SurveyMan language and runtime system.
-
+If you are interested in this project, please complete the [Browsix
+Starter
+Task](https://github.com/plasma-umass/browsix/wiki/Google-Summer-of-Code-2016-Starter-Task),
+which will get you acquainted with the Browsix environment.  As this
+is an advanced project, please choose a utility that requires you to
+implement additional kernel functionality.
