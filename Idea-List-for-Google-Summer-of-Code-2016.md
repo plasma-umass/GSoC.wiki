@@ -146,13 +146,16 @@ The suite of TeX tools form a large codebase that does a lot of
 filesystem I/O.  Ensuring these tools run acceptably may mean
 investigating how emscripten [interprets
 functions](https://github.com/kripken/emscripten/wiki/Emterpreter#deciding-on-which-methods-to-emterpret-for-async),
-as well as optimizing hot sections of Browsix.
+as well as optimizing hot sections of Browsix.  This project also
+requires the communication and cooperation between a traditional web
+application and browsix -- as such you should have a familiarity with
+the event-based programming paradigm of JavaScript.
 
 
 #### Ideal Skills
 
 - Familiarity with C, Python, and emscripten.
-- Proficiency in a frontend framework like [React](https://facebook.github.io/react/)
+- Proficiency in a frontend framework like [React](https://facebook.github.io/react/).
 
 
 #### Starter Task
@@ -164,7 +167,7 @@ which will get you acquainted with the Browsix environment.  As this
 is an advanced project, please choose a utility that requires you to
 implement additional kernel functionality.  Additionally, please work
 through the [emscripten
-tutorial[(https://kripken.github.io/emscripten-site/docs/getting_started/Tutorial.html)
+tutorial](https://kripken.github.io/emscripten-site/docs/getting_started/Tutorial.html)
 and publish a website that includes code compiled with emscripten.
 [Github Pages](https://pages.github.com/) is the recommended way to
 publish the site, as it is free, but feel free to self-host.
