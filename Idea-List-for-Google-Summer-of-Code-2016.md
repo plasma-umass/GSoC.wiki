@@ -125,6 +125,51 @@ Task](https://github.com/plasma-umass/browsix/wiki/Google-Summer-of-Code-2016-St
 which will get you acquainted with the Browsix environment.
 
 
+### In-browser [`LaTeX`](https://www.latex-project.org/) editor
+
+LaTeX is the backbone of academic publishing -- it gives authors
+precise control over the layout of their documents.  There are
+[previous efforts](https://github.com/manuels/texlive.js) that use
+Emscripten to build LaTeX for the web.  This project would build on
+this prior work, and would enable the traditional `pdflatex; bibtex;
+pdflatex; pdflatex` sequence of commands that are typically used
+to create documents with references.
+
+In addition to ensuring these tools run on top of Browsix, you will
+create a basic interactive editor, which will allow people to edit
+documents and see the formatted results side-by-side.
+
+
+#### Technical Challenges
+
+The suite of TeX tools form a large codebase that does a lot of
+filesystem I/O.  Ensuring these tools run acceptably may mean
+investigating how emscripten [interprets
+functions](https://github.com/kripken/emscripten/wiki/Emterpreter#deciding-on-which-methods-to-emterpret-for-async),
+as well as optimizing hot sections of Browsix.
+
+
+#### Ideal Skills
+
+- Familiarity with C, Python, and emscripten.
+- Proficiency in a frontend framework like [React](https://facebook.github.io/react/)
+
+
+#### Starter Task
+
+If you are interested in this project, please complete the [Browsix
+Starter
+Task](https://github.com/plasma-umass/browsix/wiki/Google-Summer-of-Code-2016-Starter-Task),
+which will get you acquainted with the Browsix environment.  As this
+is an advanced project, please choose a utility that requires you to
+implement additional kernel functionality.  Additionally, please work
+through the [emscripten
+tutorial[(https://kripken.github.io/emscripten-site/docs/getting_started/Tutorial.html)
+and publish a website that includes code compiled with emscripten.
+[Github Pages](https://pages.github.com/) is the recommended way to
+publish the site, as it is free, but feel free to self-host.
+
+
 ### Microkernelize Browsix
 
 Browsix's current design includes all shared functionality, such as
@@ -166,6 +211,8 @@ which will get you acquainted with the Browsix environment.  As this
 is an advanced project, please choose a utility that requires you to
 implement additional kernel functionality.
 
+
+
 -----
 #  SurveyMan
 [SurveyMan](https://surveyman.github.io/) is a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale. We provide support for deploying web surveys on crowdsourcing platforms (such as Mechanical Turk) and locally hosted servers.
@@ -175,10 +222,10 @@ Our target users are social scientists and market researchers. These populations
 ## Ideas
 
 ### Spreadsheet Plugin
-Implement a spreadsheet plugin that lints and statically checks compliance with the SurveyMan language specification. The implementation may also include a visualization of the survey structure as a graph. 
+Implement a spreadsheet plugin that lints and statically checks compliance with the SurveyMan language specification. The implementation may also include a visualization of the survey structure as a graph.
 
 #### Technical Challenges
-The student should decide which platform the plugin should target: e.g. MS Excel, Google Sheets, etc. Regardless of the platform, the code must be open source. We have had past success with a student implementing a Google doc plugin (GSOC 2013), so we strongly encourage students to use this API. Students will need to familiarize themselves with this platform and have internet access for development. 
+The student should decide which platform the plugin should target: e.g. MS Excel, Google Sheets, etc. Regardless of the platform, the code must be open source. We have had past success with a student implementing a Google doc plugin (GSOC 2013), so we strongly encourage students to use this API. Students will need to familiarize themselves with this platform and have internet access for development.
 
 #### Ideal Skills
 * Strength in Javascript (for Google docs implementation)
@@ -192,17 +239,17 @@ Survey responses can be thought of as a collection of possibly-[exchangable](htt
 
 This project may be split into two major components, which may be taken on by two students, or by one very ambitious, highly capable student :smile:  :
 
-1. **Backend data management** The data-processing side involves massaging data into representations that are easily query-able. These representations should be compact, so as to not put too much of a load on the browser, but they should also be shallow, so users get quick responses. Students will need to think about the complexity of queries and the size of the data they expect to see. Students should assume that database calls are costly and instead should try to do as much data manipulation in the browser as possible. 
+1. **Backend data management** The data-processing side involves massaging data into representations that are easily query-able. These representations should be compact, so as to not put too much of a load on the browser, but they should also be shallow, so users get quick responses. Students will need to think about the complexity of queries and the size of the data they expect to see. Students should assume that database calls are costly and instead should try to do as much data manipulation in the browser as possible.
 
-2. **Front-end visualization** We would like a visualization to support a set of interactive queries that change the set of currently in-focus data. 
+2. **Front-end visualization** We would like a visualization to support a set of interactive queries that change the set of currently in-focus data.
 
-Should we have two students working on this project, at the end of the summer, we will merge these two sections. However, each student will be evaluated separately. Each student will get a mock of what the other student is working on, for testing purposes. 
+Should we have two students working on this project, at the end of the summer, we will merge these two sections. However, each student will be evaluated separately. Each student will get a mock of what the other student is working on, for testing purposes.
 
-#### Technical Challenges 
+#### Technical Challenges
 
 #### Ideal Skills
 * Some data analysis experience
-* Familiarity with D3 
+* Familiarity with D3
 * Strong background in algorithms
 
 Note: Students *do not* need to have a background in statistics to understand this project.
@@ -245,5 +292,3 @@ interpreter on the web, and was limited to trivial Python
 programs. Muhammad Bhatti's GSoC project last year greatly expanded
 Ninia's feature set, including support for Python's Thread object and
 generators!
-
-
