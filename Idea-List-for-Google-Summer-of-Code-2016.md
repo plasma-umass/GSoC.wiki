@@ -7,6 +7,7 @@ Our work appears in top CS publications such as <a href="http://journals.inf.ed.
 We are looking to recruit talented GSoC students to help us push the state-of-the-art in programming language design and implementation.  We plan to merge all code contributed by GSoC students into our open source projects for dissemination to the general public.  Whenever relevant, we gratefully acknowledge \[<a href="http://dl.acm.org/citation.cfm?id=2660207" target="_blank">1</a>,<a href="http://dl.acm.org/citation.cfm?id=2594293" target="_blank">2</a>\] the work of our GSoC students in peer-reviewed scientific reports.
 
 [See below](#past-gsoc-successes) for additional ideas from successful past GSoC projects.
+
 -----
 
 #Ideas
