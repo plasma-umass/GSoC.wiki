@@ -8,7 +8,13 @@ We are looking to recruit talented GSoC students to help us push the state-of-th
 
 ## Past GSoC successes
 
+### [Automan Intelligent Debugger](http://www.bartoszjanota.com/AID-visual-revolution/)
+
+AutoMan allows programmers to write sophisticated human-computer programs that look very much like ordinary Scala programs.  This project from 2015 is a plugin for IntelliJ IDEA that allows programmers to watch an AutoMan program as it runs, step into code for certain events, and even possibly intervene on running tasks (e.g., by manually supplying answers).
+
 ![Automan](automan_debugger.png)
+
+
 -----
 
 #Ideas
