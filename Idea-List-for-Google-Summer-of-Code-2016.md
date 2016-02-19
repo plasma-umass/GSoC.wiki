@@ -25,7 +25,7 @@ intervene on running tasks (e.g., by manually supplying answers).
 Prakhar's project last year implemented a drag-and-drop frontend
 project where users could create, randomize and debug surveys.
 
-![SurveyMan](Screen.Shot.2015-08-16.at.11.01.36.AM.png)
+![SurveyMan](https://raw.githubusercontent.com/plasma-umass/GSoC/master/Screen.Shot.2015-08-16.at.11.01.36.AM.png)
 
 ### [Ninia](https://www.google-melange.com/gsoc/project/details/google/gsoc2015/mdrbhatti/5741031244955648)
 
