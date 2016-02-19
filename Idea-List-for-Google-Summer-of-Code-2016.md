@@ -15,12 +15,8 @@ We are looking to recruit talented GSoC students to help us push the state-of-th
 We've prepared the following list of projects that are of most interest to us.  Students may also propose their own variations on these projects:
 
 * [Browsix](https://github.com/plasma-umass/browsix) [&#x25BC;](#doppio-doppiojvm): A Unix-like operating system for the browser
-  * [An init system &#x25BC;](#implement-an-init-system-and-ipc-for-browsix)
-  * [Microkernelize &#x25BC;](#microkernelize-browsix)
-* [SurveyMan](https://github.com/etosch/SurveyMan)[&#x25BC;](#surveyman): a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale
-  * [R Interface &#x25BC;](#r-interface)
-  * [Blocks Language Front End &#x25BC;] (#blocks-language-front-end)
-
+  * [init and IPC services &#x25BC;](#implement-an-init-system-and-ipc-for-browsix)
+  * [Refactor into microkernel &#x25BC;](#microkernelize-browsix)
 
 Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
 
