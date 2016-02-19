@@ -256,7 +256,7 @@ Should we have two students working on this project, at the end of the summer, w
 * Familiarity with D3
 * Strong background in algorithms
 
-Note: Students *do not* need to have a background in statistics to understand this project.
+Note: Students *do not* need to have a background in statistics to understand and succeed on this project.
 
 #### Starter Task
 If your interest is in the backend:
