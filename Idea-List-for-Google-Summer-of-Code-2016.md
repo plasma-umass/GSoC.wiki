@@ -217,6 +217,15 @@ The student should decide which platform the plugin should target: e.g. MS Excel
 Select the platform and write a plugin that causes a dialog box to appear with "Hello World!" when the user clicks on the first cell (e.g. A1).
 
 ### Response Visualization
+Survey responses can be thought of as a collection of possibly-exchangable (but not necessarily independent) random variables. As such, we expect survey responses have probability distributions in high dimensional space. This kind of data can be difficult to analyze for exploratory data analysis, so we propose designing an interactive dashboard for visualizing survey responses. 
+
+This project may be split into two major components, which may be taken on by two students, or by one very ambitious, highly capable student :smile:  :
+
+1. *Backend data management* The data-processing side involves massaging data into representations that are easily query-able. These representations should be compact, so as to not put too much of a load on the browser, but they should also be shallow, so users get quick responses. Students will need to think about the complexity of queries and the size of the data they expect to see. Students should assume that database calls are costly and instead should try to do as much data manipulation in the browser as possible. 
+
+2. *Front-end visualization* We would like a visualization to support a set of interactive queries that change the set of currently in-focus data. 
+
+Should we have two students working on this project, at the end of the summer, we will merge these two sections. However, each student will be evaluated separately. Each student will get a mock of what the other student is working on, for testing purposes. 
 
 #### Technical Challenges
 
