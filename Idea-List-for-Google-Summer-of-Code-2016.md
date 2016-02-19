@@ -225,43 +225,95 @@ Our target users are social scientists and market researchers. These populations
 
 ## Ideas
 
-### Spreadsheet Plugin
-Implement a spreadsheet plugin that lints and statically checks compliance with the SurveyMan language specification. The implementation may also include a visualization of the survey structure as a graph.
-
-#### Technical Challenges
-The student should decide which platform the plugin should target: e.g. MS Excel, Google Sheets, etc. Regardless of the platform, the code must be open source. We have had past success with a student implementing a Google doc plugin (GSOC 2013), so we strongly encourage students to use this API. Students will need to familiarize themselves with this platform and have internet access for development.
-
-#### Ideal Skills
-* Strength in Javascript (for Google docs implementation)
-* Interest in User Experience and Human Factors
-
-#### Starter Task
-Select the platform and write a plugin that causes a dialog box to appear with "Hello World!" when the user clicks on the first cell (e.g. A1).
-
 ### Response Visualization
-Survey responses can be thought of as a collection of possibly-[exchangable](https://en.wikipedia.org/wiki/Exchangeable_random_variables) (but not necessarily independent) random variables. As such, we expect survey responses have probability distributions in high dimensional space. This kind of data can be difficult to analyze for exploratory data analysis, so we propose designing an interactive dashboard for visualizing survey responses.
 
-This project may be split into two major components, which may be taken on by two students, or by one very ambitious, highly capable student :smile:  :
+Survey responses can be thought of as a collection of
+possibly-[exchangable](https://en.wikipedia.org/wiki/Exchangeable_random_variables)
+(but not necessarily independent) random variables. As such, we expect
+survey responses have probability distributions in high dimensional
+space. This kind of data can be difficult to analyze for exploratory
+data analysis, so we propose designing an interactive dashboard for
+visualizing survey responses.
 
-1. **Backend data management** The data-processing side involves massaging data into representations that are easily query-able. These representations should be compact, so as to not put too much of a load on the browser, but they should also be shallow, so users get quick responses. Students will need to think about the complexity of queries and the size of the data they expect to see. Students should assume that database calls are costly and instead should try to do as much data manipulation in the browser as possible.
+This project may be split into two major components, which may be
+taken on by two students, or by one very ambitious, highly capable
+student :smile: :
 
-2. **Front-end visualization** We would like a visualization to support a set of interactive queries that change the set of currently in-focus data.
+1. **Backend data management** The data-processing side involves
+   massaging data into representations that are easily
+   query-able. These representations should be compact, so as to not
+   put too much of a load on the browser, but they should also be
+   shallow, so users get quick responses. Students will need to think
+   about the complexity of queries and the size of the data they
+   expect to see. Students should assume that database calls are
+   costly and instead should try to do as much data manipulation in
+   the browser as possible.
 
-Should we have two students working on this project, at the end of the summer, we will merge these two sections. However, each student will be evaluated separately. Each student will get a mock of what the other student is working on, for testing purposes.
+2. **Front-end visualization** We would like a visualization to
+   support a set of interactive queries that change the set of currently
+   in-focus data.
+
+Should we have two students working on this project, at the end of the
+summer, we will merge these two sections. However, each student will
+be evaluated separately. Each student will get a mock of what the
+other student is working on, for testing purposes.
 
 #### Technical Challenges
 
+Both the backend and frontend parts of this project will be
+implemented in JavaScript.  The backend part will require proficiency
+with algorithms, and the frontend will have a heavy focus on user
+interface and experience.
+
 #### Ideal Skills
+
 * Some data analysis experience
-* Familiarity with D3
+* Familiarity with [D3](https://d3js.org/)
 * Strong background in algorithms
 
 Note: Students *do not* need to have a background in statistics to understand and succeed on this project.
 
 #### Starter Task
+
 If your interest is in the backend:
 
+* Successfully build the [SurveyMan
+  Runner](https://github.com/SurveyMan/Runner) locally, and fix one of
+  the [issues](https://github.com/SurveyMan/Runner/issues) in that
+  repository.  Open a pull-request with your bug fix or improvement,
+  and work with us to get that PR merged.
+
 If your interest is in the frontend:
+
+* Create a visualization with D3 and publish it on [Github Pages](https://pages.github.com/).
+
+
+### Spreadsheet Plugin
+
+Implement a spreadsheet plugin that lints and statically checks
+compliance with the SurveyMan language specification. The
+implementation may also include a visualization of the survey
+structure as a graph.
+
+#### Technical Challenges
+
+The student should decide which platform the plugin should target:
+e.g. MS Excel, Google Sheets, etc. Regardless of the platform, the
+code must be open source. We have had past success with a student
+implementing a Google doc plugin (GSOC 2013), so we strongly encourage
+students to use this API. Students will need to familiarize themselves
+with this platform and have internet access for development.
+
+#### Ideal Skills
+
+* Strength in Javascript (for Google docs implementation)
+* Interest in User Experience and Human Factors
+
+#### Starter Task
+
+Select the platform and write a plugin that causes a dialog box to
+appear with "Hello World!" when the user clicks on the first cell
+(e.g. A1).
 
 
 ----
