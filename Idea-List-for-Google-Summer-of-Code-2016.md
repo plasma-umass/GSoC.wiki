@@ -197,7 +197,7 @@ implement additional kernel functionality.
 
 -----
 #  SurveyMan
-SurveyMan is a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale. We provide support for deploying web surveys on crowdsourcing platforms (such as Mechanical Turk) and locally hosted servers.
+[SurveyMan](https://surveyman.github.io/) is a programming language and runtime system for designing, debugging, and deploying surveys on the web at scale. We provide support for deploying web surveys on crowdsourcing platforms (such as Mechanical Turk) and locally hosted servers.
 
 Our target users are social scientists and market researchers. These populations have varying expected technical skill and preferred tools. SurveyMan reduces the burden of writing and deploying surveys for these users.
 
@@ -217,7 +217,7 @@ The student should decide which platform the plugin should target: e.g. MS Excel
 Select the platform and write a plugin that causes a dialog box to appear with "Hello World!" when the user clicks on the first cell (e.g. A1).
 
 ### Response Visualization
-Survey responses can be thought of as a collection of possibly-exchangable (but not necessarily independent) random variables. As such, we expect survey responses have probability distributions in high dimensional space. This kind of data can be difficult to analyze for exploratory data analysis, so we propose designing an interactive dashboard for visualizing survey responses. 
+Survey responses can be thought of as a collection of possibly-[exchangable](https://en.wikipedia.org/wiki/Exchangeable_random_variables) (but not necessarily independent) random variables. As such, we expect survey responses have probability distributions in high dimensional space. This kind of data can be difficult to analyze for exploratory data analysis, so we propose designing an interactive dashboard for visualizing survey responses.
 
 This project may be split into two major components, which may be taken on by two students, or by one very ambitious, highly capable student :smile:  :
 
