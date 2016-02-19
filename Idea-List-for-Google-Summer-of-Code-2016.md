@@ -6,8 +6,6 @@ Our work appears in top CS publications such as <a href="http://journals.inf.ed.
 
 We are looking to recruit talented GSoC students to help us push the state-of-the-art in programming language design and implementation.  We plan to merge all code contributed by GSoC students into our open source projects for dissemination to the general public.  Whenever relevant, we gratefully acknowledge \[<a href="http://dl.acm.org/citation.cfm?id=2660207" target="_blank">1</a>,<a href="http://dl.acm.org/citation.cfm?id=2594293" target="_blank">2</a>\] the work of our GSoC students in peer-reviewed scientific reports.
 
-[See below](#past-gsoc-successes) for additional ideas from successful past GSoC projects.
-
 -----
 
 #Ideas
@@ -24,6 +22,9 @@ We've prepared the following list of projects that are of most interest to us.  
 Please [get in touch][googlegroup] if you are interested in working on any of these projects. We'll be happy to give feedback on your application, and to get you started on small bugs. Also, take some time to read Google's [advice for students][googadvice].
 
 Please use our [[Application Template]] for your project proposal.
+
+Also, [see below](#past-gsoc-successes) for additional inspiration from successful past GSoC projects.
+
 
 [googlegroup]: https://groups.google.com/forum/?fromgroups#!forum/plasma-umass-gsoc
 [googadvice]: https://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents
