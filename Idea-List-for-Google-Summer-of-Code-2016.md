@@ -12,7 +12,7 @@ We are looking to recruit talented GSoC students to help us push the state-of-th
 
 We've prepared the following list of projects that are of most interest to us.  Students may also propose their own variations on these projects:
 
-* [Browsix](https://github.com/plasma-umass/browsix) [&#x25BC;](#doppio-doppiojvm): A Unix-like operating system for the browser
+* [Browsix](https://github.com/plasma-umass/browsix) [&#x25BC;](#browsix): A Unix-like operating system for the browser
   * [init and IPC services &#x25BC;](#implement-an-init-system-and-ipc-for-browsix)
   * [in-browser LaTeX editor &#x25BC;](#in-browser-latex-editor)
   * [Refactor into microkernel &#x25BC;](#microkernelize-browsix)
