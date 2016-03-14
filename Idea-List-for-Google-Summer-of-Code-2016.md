@@ -281,7 +281,7 @@ If your interest is in the backend:
   Runner](https://github.com/SurveyMan/Runner) locally, and fix one of
   the [issues](https://github.com/SurveyMan/Runner/issues) in that
   repository.  Open a pull-request with your bug fix or improvement,
-  and work with us to get that PR merged.
+  and work with us to get that PR merged. **NOTE: The current version of the Runner relies on a version of SurveyMan not currently available in Maven Central. You must first install the proper version of SurveyMan locally. Clone the [SurveyMan language](https://github.com/SurveyMan/SurveyMan) repository and run `mvn install`. This will install the jar so that Runner can find it. Then, in the Runner repository, execute `make package`.** This will produce `runner.jar`, which you need to run a survey locally. The output of the survey will be the input of this analysis tool.
 
 If your interest is in the frontend:
 
