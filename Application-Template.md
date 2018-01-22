@@ -1,4 +1,4 @@
-Please use the following application template when applying to our Google Summer of Code organization. [Contact us](http://esipfed.org/contact) if you have any questions, or if you want advice on your proposal.
+Please use the following application template when applying to our Google Summer of Code organization. [Contact us] if you have any questions, or if you want advice on your proposal.
 
 **Part 1. Your general information**
 
