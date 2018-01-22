@@ -18,7 +18,7 @@ Please use the following application template when applying to our Google Summer
 
 **Part 3. Your project proposal**
 
-1. Which ESIP community project are you proposing to work on?
+1. Which project are you proposing to work on?
 2. Provide a high-level description of your project proposal. Do you plan to use any particular libraries, languages, etc?  Briefly describe your proposed project’s architecture.
 3. Give a timeline or schedule that explains how you plan to complete your proposed project.  Be as specific as possible, and include goals along the way. Be sure to specify at least one midterm objective.
 4. How will you ensure that your contribution will be understandable and maintainable after GSoC ends?
